@@ -1,4 +1,3 @@
-## Commands
 El prefijo cambiará según se haya configurado
 - square brackets [optional option]
 - angle brackets \<required argument\>
