@@ -1,6 +1,6 @@
 This article describes each of the options in the bot's configuration files (found in the [configs/](https://github.com/EasyXploit/HelpBot/tree/master/configs) directory), both the behavior they modify and the values they can take.
 
-## automod.json
+## [automod.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/automod.json)
 This file controls the settings for the behavior of the bot's autonomous moderation system.
 | **Key**                     | **Default value** | **Data type**                                                                                    | **Description**                                                                                                                     |
 |-----------------------------|-------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
