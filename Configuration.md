@@ -50,10 +50,10 @@ In this file, the different sanctions that are applied to members who are sancti
 ## [bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/bannedWords.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
-## [colors.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/colors.json)
+## [colors.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/colors.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
-## [commands.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
+## [commands.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
 ### Common keys
@@ -62,20 +62,20 @@ Keys common to all commands.
 ### Specific keys
 Specific keys of some commands.
 
-## [guild.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/guild.json)
+## [guild.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/guild.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
-## [keys.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/keys.json)
+## [keys.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/keys.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
-## [levelingRewards.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/levelingRewards.json)
+## [levelingRewards.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/levelingRewards.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
-## [music.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/music.json)
+## [music.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/music.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
-## [presence.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/presence.json)
+## [presence.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/presence.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
-## [xp.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
+## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
