@@ -148,4 +148,4 @@ These parameters allow you to configure settings related to media playback funct
 | userQueueLimit    | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)                                                                                                   | `50`              | Sets the limit of tracks that a particular member can add to the reproduction queue.                                                                                                                   |
 
 ## [presence.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/presence.json)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
+This section details the options that allow you to configure the bot's [rich-presence](https://discord.com/developers/docs/rich-presence/how-to), that is, the information displayed in the bot's profile.
