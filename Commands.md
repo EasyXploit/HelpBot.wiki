@@ -6,7 +6,7 @@ The syntax notation of these commands follows the following rules:
 - **Curly braces:** {default argument}
 - **Parenthesis:** (miscellaneous info)
 - **Double quotes:** "literal text argument"
-- **Vertical bar:** option1 | option2
+- **Vertical bar:** possibility1 | possibility2
 
 > In this article, the command syntax is described using the default `!` prefix, although this may be different if you have set a different prefix, as detailed in the ["Configuration > guild.json"](https://github.com/EasyXploit/HelpBot/wiki/Configuration#guildjson) section.
 
