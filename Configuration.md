@@ -48,7 +48,7 @@ In this file, the different sanctions that are applied to members who are sancti
 | age      | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Milliseconds                                  | The minimum age (time of life) of the sanctions so that they are added to the total of sanctions. |
 
 ## [bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/bannedWords.json)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
+This file allows you to add a list with the words that the bot must **filter** in case they are found in the messages that the members send to the server's text channels, and they must be added as a list of keys (without value) as you can see in the default values for the [bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/bannedWords.json) file.
 
 ## [colors.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/colors.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
