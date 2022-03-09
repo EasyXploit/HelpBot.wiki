@@ -1,4 +1,4 @@
-This article describes each of the options in the bot's configuration files (found in the `configs/` directory), both the behavior they modify and the values they can take.
+This article describes each of the options in the bot's configuration files (found in the [configs/](https://github.com/EasyXploit/HelpBot/tree/master/configs) directory), both the behavior they modify and the values they can take.
 
 ## automod.json
 This file controls the settings for the behavior of the bot's autonomous moderation system.
@@ -39,7 +39,7 @@ This file controls the operation of each of the autonomous moderation filters to
 | quantity      | massEmojis, massMentions, massSpoilers | `20`, `5`, `10`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The limit of emojis, mentions and spoilers that a message can have.       |
 
 ## automodRules.json
-
+In this file, the different sanctions that are applied to members who are sanctioned a certain number of times in a certain period of time, are placed in descending order of verification.
 
 ## bannedWords.json
 
