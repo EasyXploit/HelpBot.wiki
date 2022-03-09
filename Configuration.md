@@ -65,6 +65,7 @@ In this file, the different sanctions that are applied to members who are sancti
 | duration | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Milliseconds                                  | Sets the duration of the action (if applicable).                                                  |
 | quantity | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Number > 0                                    | Indicates the number of violations required to apply the action.                                  |
 | age      | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Milliseconds                                  | The minimum age (time of life) of the sanctions so that they are added to the total of sanctions. |
+> You can add new rules by creating new [objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) following the [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) specification, in the order you want.
 
 ## [bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/bannedWords.json)
 This file allows you to add a list with the words that the bot must **filter** in case they are found in the messages that the members send to the server's text channels, and they must be added as a list of keys (without value) as you can see in the default values for the [bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/bannedWords.json) file.
@@ -117,11 +118,18 @@ If you want to replace the built-in emojis with other server-emojis, you can do 
 * Replacing the emoji file in [resources/emojis/](https://github.com/EasyXploit/HelpBot/tree/master/resources/emojis) (but keeping the same name).
 
 ## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
+This settings defines the behavior of the bot regarding the experience point (xp) bonus system based on members activity in text and voice channels.
+| **Key**        | **Data type**                                                                                                                                                                                       | **Default value** | **Description**                                                                                                               |
+|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| nonXPRoles     | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | List of role IDs ([snowflakes](https://discord.com/developers/docs/reference#snowflakes)) which can't earn XP.                |
+| nonXPChannels  | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | List of text/voice channels IDs ([snowflakes](https://discord.com/developers/docs/reference#snowflakes)) where can't earn XP. |
+| XPGainInterval | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)                                                                                                   | `60000`           | Interval (in `milliseconds`) in which XP is gained through voice channel activity.                                            |
+> This section is under development.
 
 ## [levelingRewards.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/levelingRewards.json)
 Aquí se añade un listado que relaciona un nivel (obtenido mediante las recompensas de XP) y los roles que obtendrá el miembro al alcanzar dicho nivel.
-Los roles anteriores se eliminarán
+
+
 
 ## [music.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/music.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
