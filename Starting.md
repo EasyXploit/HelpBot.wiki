@@ -6,8 +6,9 @@ A redactar aquí:
 * Creación de la cuenta del bot (y guardado de key).
 * Configuraciones previas del bot.
 * Scripts de ejecución.
-* Consejos finales
+* Consejos finales.
 
 Pendiente en la Wiki
-* Navegación lateral personalizada
-* ¿Pie/s de página?
+* [commands.json > Specific keys](https://github.com/EasyXploit/HelpBot/wiki/Configuration#specific-keys).
+* Navegación lateral personalizada.
+* ¿Pie/s de página?.
