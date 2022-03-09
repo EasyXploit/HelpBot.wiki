@@ -28,8 +28,8 @@ This file controls the operation of each of the autonomous moderation filters to
 | status         | `false`           | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)                                                                                                 | Enables (`true`) or disables (`false`) the application of this filter.                                                                                  |
 | action         | `3`               | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)                                                                                                   | Chooses how the content of messages will be moderated:<br /> - `1`: Deletes the message.<br /> - `2`: Warns the member.<br /> - `3`: Deletes and warns. |
 | reason         | `N/A`   | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)                                                                                                 | Configures the reason the member is warned and/or noted in the infractions database.                                                                    |
-| bypassRoles    | `[]`              | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | List of roles to which the filter is not applied.                                                                                                       |
-| bypassChannels | `[]`              | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | List of channels in which the filter is not applied.                                                                                                    |
+| bypassRoles    | `[]`              | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | List of role IDs to which the filter is not applied.                                                                                                       |
+| bypassChannels | `[]`              | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | List of channel IDs in which the filter is not applied.                                                                                                    |
 
 ### Specific configurations:
 | **Key**       | **Filter/s**                           | **Default value/s** | **Data type/s**                                                                               | **Description**                                                           |
@@ -66,6 +66,8 @@ In this file the colors of the [embed](https://discord.com/developers/docs/resou
 
 ## [commands.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
+
+
 
 ### Common keys
 Keys common to all commands.
