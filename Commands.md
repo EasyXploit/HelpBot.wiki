@@ -1,15 +1,14 @@
-El prefijo cambiará según se haya configurado
-- square brackets [optional option]
-- angle brackets \<required argument\>
-- curly braces {default values}
-- parenthesis (miscellaneous info)
-- double quotes "literal text"
-  
-### Configuration
-| **Command** | **Aliases**        | **Syntax**    | **Description**                                                                                                   |
-|-------------|--------------------|---------------|-------------------------------------------------------------------------------------------------------------------|
-| setup       | start              | `!setup`      | Launches an interactive wizard to set up the bot for the first time.                                              |
-| invitation  | perminvite, invite | `!invitation` | Generates or retrieves a permanent invite link in the rules channel, or in the first text channel that allows it. |
+These are the commands that **HelpBot** has, and whose permissions and operation can be configured through the `commands.json` configuration file, as described in the ["Configuration"](https://github.com/EasyXploit/HelpBot/wiki/Configuration) section.
+
+The syntax notation of these commands follows the following rules:
+- **Square brackets:** [optional argument]
+- **Angle brackets:** \<required argument\>
+- **Curly braces:** {default argument}
+- **Parenthesis:** (miscellaneous info)
+- **Double quotes:** "literal text argument"
+- **Vertical bar:** option1 | option2
+
+> In this article, the command syntax is described using the default `!` prefix, although this may be different if you have set a different prefix, as detailed in the ["Configuration > guild.json"](https://github.com/EasyXploit/HelpBot/wiki/Configuration#guildjson) section.
 
 ### Information
 | **Command** | **Aliases**   | **Syntax**  | **Description**                                                |
@@ -67,6 +66,7 @@ El prefijo cambiará según se haya configurado
 ### Tools
 | **Command** | **Aliases**   | **Syntax**                                                                      | **Description**                                                                                                    |
 |-------------|---------------|---------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| invitation  | perminvite, invite | `!invitation` | Generates or retrieves a permanent invite link in the rules channel, or in the first text channel that allows it. |
 | poll        |               | `!poll [new \| end] [id]`                                                       | Starts an interactive wizard to create a poll, or ends an ongoing one.                                             |
 | purge       | clean         | `!purge <quantity> [#channel \| id]`                                            | Deletes a certain number of messages in a channel (as long as they are not older than 14 days).                    |
 | send        |               | `!send <"embed" \| "normal"> <message>`                                         | The bot will send a message to the current text channel, with or without embedded formatting.                      |
