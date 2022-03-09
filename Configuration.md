@@ -88,6 +88,7 @@ Specific keys of some commands.
 | rmwarn      | whitelistedRolesToRemoveAnyWarn    | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                |                 |
 | slowmode    | whitelistedRolesToUseUnlimitedTime | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                |                 |
 | tempmute    | whitelistedRolesToUseUnlimitedTime | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                |                 |
+> This section is under development.
 
 ## [guild.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/guild.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
