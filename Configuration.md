@@ -1,5 +1,6 @@
-This article describes each of the options in the bot's configuration files (found in the [configs/](https://github.com/EasyXploit/HelpBot/tree/master/configs) directory), both the behavior they modify and the values they can take.<br /><br />
-For certain configurations, you will need to know the `IDs` of some members/roles/channels, which you can obtain by following [these instructions](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).
+This article describes each of the options in the bot's configuration files (found in the [configs/](https://github.com/EasyXploit/HelpBot/tree/master/configs) directory), both the behavior they modify and the values they can take.<br />
+For certain configurations, you will need to know the `IDs` of some members/roles/channels, which you can obtain by following [these instructions](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).<br />
+> **WARNING:** All the keys that have a default value must always have a valid value, or else the bot will have performance problems.
 
 ## [automod.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/automod.json)
 This file controls the settings for the behavior of the bot's autonomous moderation system.
@@ -98,8 +99,8 @@ Si deseas reemplazar los emojis incorporados por otros emojis, puedes hacerlo de
 * Colocando el ID ([snowflake](https://discord.com/developers/docs/reference#snowflakes)) del emoji de guild que desees, en el campo correspondiente.
 * Sustituyendo el fichero del emoji en [resources/emojis/](https://github.com/EasyXploit/HelpBot/tree/master/resources/emojis) (pero conservando el mismo nombre).
 
-## [guild.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/guild.json)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
+## [main.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/main.json)
+Estos son los ajustes principales del bot, y que determinan aspectos fundamentales de su comportamiento general.<br />
 
 ## [keys.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/keys.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
