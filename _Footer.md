@@ -1,1 +1,1 @@
-Test
+Si necesitas comentar conmigo algo sobre este repositorio, recuerda que puedes contactar conmigo mediante Discord, accediendo a mi comunidad (en español): [República Gamer](https://l.instagram.com/?u=https%3A%2F%2Fdiscord.gg%2FBHkVhjJaCr&e=ATNUAvHifkmQsGBMBRWBnwvSnD4ymBUaTisFF-wR4NW6QK6wKlpqsuxPizGTuePseW2c9hqMdEjfQ0r1_C1o2Q&s=1).
