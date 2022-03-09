@@ -1,4 +1,4 @@
-These are the commands that **HelpBot** has, and whose permissions and operation can be configured through the `commands.json` configuration file, as described in the ["Configuration"](https://github.com/EasyXploit/HelpBot/wiki/Configuration) section.
+These are the commands that **HelpBot** has, and whose permissions and operation can be configured through the `commands.json` configuration file, as described in the ["Configuration"](https://github.com/EasyXploit/HelpBot/wiki/Configuration#commandsjson) section.
 
 The syntax notation of these commands follows the following rules:
 - **Square brackets:** [optional argument]
