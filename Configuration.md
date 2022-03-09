@@ -116,14 +116,15 @@ If you want to replace the built-in emojis with other server-emojis, you can do 
 * Putting the ID ([snowflake](https://discord.com/developers/docs/reference#snowflakes)) of the server-emoji you want, in the corresponding field.
 * Replacing the emoji file in [resources/emojis/](https://github.com/EasyXploit/HelpBot/tree/master/resources/emojis) (but keeping the same name).
 
-## [levelingRewards.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/levelingRewards.json)
+## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
+
+## [levelingRewards.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/levelingRewards.json)
+Aquí se añade un listado que relaciona un nivel (obtenido mediante las recompensas de XP) y los roles que obtendrá el miembro al alcanzar dicho nivel.
+Los roles anteriores se eliminarán
 
 ## [music.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/music.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
 ## [presence.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/presence.json)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
-
-## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
