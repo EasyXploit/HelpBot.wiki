@@ -35,6 +35,7 @@ This file controls the operation of each of the autonomous moderation filters to
 | **Key**       | **Filter/s**                           | **Default value/s** | **Possible value/s**                                                                               | **Description**                                                           |
 |---------------|----------------------------------------|-------------------|---------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
 | minimumLength | uppercase                              | `50`              | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The minimum size (in `characters`) that a message must have to be filtered. |
+| percentage | uppercase                              | `75`              | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The percentage of capital letters (with respect to the rest of the text) that the message must have to activate the filter. |
 | quantity      | massEmojis, massMentions, massSpoilers | `20`, `5`, `10`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The limit of emojis, mentions and spoilers that a message can have.       |
 
 ## automodRules.json
