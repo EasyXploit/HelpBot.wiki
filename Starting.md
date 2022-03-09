@@ -5,6 +5,10 @@ A redactar aquí:
 * Clonación del repo.
 * Creación de la cuenta del bot (y guardado de key).
 * Configuraciones previas del bot.
+* Configuraciones opcionales del bot.
+
+***
+
 * Scripts de ejecución.
 * Consejos finales.
 
