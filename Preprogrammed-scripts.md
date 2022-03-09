@@ -17,14 +17,19 @@ To add a new script, you'll need to add a new `case` to the `switch` statement t
 switch (args[0]) {
       case 'welcome':
               //Some code ...
+              break;
       case 'goodbye':
               //Some code ...
+              break;
       case 'assortStats':
               //Some code ...
+              break;
       case 'yourNewScriptName':
               //Your new code will be here!
+              break;
       default:
               //Some code ...
+              break;
 }
 ```
 Si necesitas acceder a los parámetros que el usuario proporcione, tendrás que acceder al [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) `args` a partir del índice `1`.<br />
