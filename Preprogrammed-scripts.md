@@ -35,5 +35,5 @@ switch (args[0]) {
 
 ***
 
-If you need to access parameters that the user provides, you will need to access the [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) `args` from from index `1`.<br />
+If you need to access parameters that the user provides, you will need to access the `args` [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) from from index `1`.<br />
 E.g. `const parameter1 = args[1];`
