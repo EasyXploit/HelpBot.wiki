@@ -51,12 +51,18 @@ In this file, the different sanctions that are applied to members who are sancti
 This file allows you to add a list with the words that the bot must **filter** in case they are found in the messages that the members send to the server's text channels, and they must be added as a list of keys (without value) as you can see in the default values for the [bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/bannedWords.json) file.
 
 ## [colors.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/colors.json)
+In this file the colors of the [embed](https://discord.com/developers/docs/resources/channel#embed-object) messages that the bot shows to the user are configured.
+> Can be a [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number), an [hex](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#hexadecimal_notation) [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String), or an [RGB](https://developer.mozilla.org/es/docs/Glossary/RGB) [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array).
 
-> Can be a [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number), [hex](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#hexadecimal_notation) [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String), or an [RGB](https://developer.mozilla.org/es/docs/Glossary/RGB) [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array).
-* primary
-* error
-* error2
-
+* `primary`: It is the general color of the bot, used in most cases.
+* `error`: Used to display the __highest__ severity errors.
+* `error2`: Used to display errors of __minor__ severity.
+* `correct`: Used to display correct operations of __most__ importance.
+* `correct2`: Used to display correct operations of __minor__ importance.
+* `warning`: Used to display important warnings.
+* `debugging`: Is the one used for debugging messages.
+* `information`: It is used for informative messages.
+* `logging`: Is the one used for logging messages.
 
 ## [commands.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
