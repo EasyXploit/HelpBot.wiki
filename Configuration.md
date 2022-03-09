@@ -7,7 +7,7 @@ This file controls the settings for the behavior of the bot's autonomous moderat
 | newMemberTimeDelimiter      | `1800000`           | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The timestamp (in `milliseconds`) after which a member is no longer considered "new" to the guild.                                |
 | newSpammerMemberBanDuration | `1209600000`        | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Indicates the duration (in `milliseconds`) that the bans of people who have just joined the guild (defined on the `newMemberTimeDelimiter` key) and who have sent guild invites will last. |
 
-## automodFilters.json
+## [automodFilters.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/automodFilters.json)
 This file controls the operation of each of the autonomous moderation filters to which messages sent by guild members are subjected.
 
 ### Filters:
@@ -38,7 +38,7 @@ This file controls the operation of each of the autonomous moderation filters to
 | percentage | uppercase                              | `75`              | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The percentage of capital letters (with respect to the rest of the text) that the message must have to activate the filter. |
 | quantity      | massEmojis, massMentions, massSpoilers | `20`, `5`, `10`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The limit of emojis, mentions and spoilers that a message can have.       |
 
-## automodRules.json
+## [automodRules.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/automodRules.json)
 In this file, the different sanctions that are applied to members who are sanctioned a certain number of times in a certain period of time, are placed in descending order of verification.
 | **Key**  | **Data type**                                                                                     | **Possible value**                            | **Description**                                                                                   |
 |----------|---------------------------------------------------------------------------------------------------|-----------------------------------------------|---------------------------------------------------------------------------------------------------|
@@ -47,34 +47,34 @@ In this file, the different sanctions that are applied to members who are sancti
 | quantity | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Number > 0                                    | Indicates the number of violations required to apply the action.                                  |
 | age      | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Milliseconds                                  | The minimum age (time of life) of the sanctions so that they are added to the total of sanctions. |
 
-## bannedWords.json
+## [bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/bannedWords.json)
 
 
-## colors.json
+## [colors.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/colors.json)
 
 
-## commands.json
+## [commands.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
 
 
-### Claves comunes
+### Common keys
 Claves comunes a todos los comandos
 
-### Claves específicas
+### Specific keys
 Claves específicas de cada comando
 
-## guild.json
+## [guild.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/guild.json)
 
 
-## keys.json
+## [keys.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/keys.json)
 
 
-## levelingRewards.json
+## [levelingRewards.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/levelingRewards.json)
 
 
-## music.json
+## [music.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/music.json)
 
 
-## presence.json
+## [presence.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/presence.json)
 
 
-## xp.json
+## [xp.json](bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
