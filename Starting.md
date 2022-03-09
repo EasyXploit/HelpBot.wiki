@@ -43,5 +43,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut 
 
 Pendiente en la Wiki
 * [commands.json > Specific keys](https://github.com/EasyXploit/HelpBot/wiki/Configuration#specific-keys).
+* [xp.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#xp).
 * Navegación lateral personalizada.
 * ¿Pie/s de página?.
