@@ -108,11 +108,11 @@ Specific keys of some commands.
 
 
 ## [customEmojis.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/customEmojis.json)
-Este fichero está diseñado para ser _cumplimentado automáticamente_ por el bot.<br />
-Aquí se almacenan los emojis que el bot carga en la guild y que son necesarios para el diseño de algunos [embeds](https://discord.com/developers/docs/resources/channel#embed-object).<br /><br />
-Si deseas reemplazar los emojis incorporados por otros emojis, puedes hacerlo de dos formas:
-* Colocando el ID ([snowflake](https://discord.com/developers/docs/reference#snowflakes)) del emoji de guild que desees, en el campo correspondiente.
-* Sustituyendo el fichero del emoji en [resources/emojis/](https://github.com/EasyXploit/HelpBot/tree/master/resources/emojis) (pero conservando el mismo nombre).
+This file is designed to be _automatically filled_ by the bot.<br />
+The emojis that the bot loads in the guild and that are necessary for the design of some [embeds](https://discord.com/developers/docs/resources/channel#embed-object) are stored here.<br /><br />
+If you want to replace the built-in emojis with other server-emojis, you can do it in two ways:
+* Putting the ID ([snowflake](https://discord.com/developers/docs/reference#snowflakes)) of the server-emoji you want, in the corresponding field.
+* Replacing the emoji file in [resources/emojis/](https://github.com/EasyXploit/HelpBot/tree/master/resources/emojis) (but keeping the same name).
 
 ## [levelingRewards.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/levelingRewards.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
