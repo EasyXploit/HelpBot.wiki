@@ -27,7 +27,7 @@ This file controls the operation of each of the autonomous moderation filters to
 |----------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | status         | `false`           | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)                                                                                                 | Enables (`true`) or disables (`false`) the application of this filter.                                                                                  |
 | action         | `3`               | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)                                                                                                   | Chooses how the content of messages will be moderated:<br /> - `1`: Deletes the message.<br /> - `2`: Warns the member.<br /> - `3`: Deletes and warns. |
-| reason         | `N/A`   | [String]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String )                                                                                                 | Configures the reason the member is warned and/or noted in the infractions database.                                                                    |
+| reason         | `N/A`   | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)                                                                                                 | Configures the reason the member is warned and/or noted in the infractions database.                                                                    |
 | bypassRoles    | `[]`              | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | List of roles to which the filter is not applied.                                                                                                       |
 | bypassChannels | `[]`              | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | List of channels in which the filter is not applied.                                                                                                    |
 
@@ -51,7 +51,12 @@ In this file, the different sanctions that are applied to members who are sancti
 This file allows you to add a list with the words that the bot must **filter** in case they are found in the messages that the members send to the server's text channels, and they must be added as a list of keys (without value) as you can see in the default values for the [bannedWords.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/bannedWords.json) file.
 
 ## [colors.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/colors.json)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
+
+> Can be a [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number), [hex](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#hexadecimal_notation) [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String), or an [RGB](https://developer.mozilla.org/es/docs/Glossary/RGB) [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array).
+* primary
+* error
+* error2
+
 
 ## [commands.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
