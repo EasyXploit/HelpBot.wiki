@@ -1,1 +1,1 @@
-If you need to talk with me about this repository, remember that you can contact me through Discord, accessing my community (in Spanish): [República Gamer](https://discord.gg/BHkVhjJaCr).
+If you need to talk with me about this repository, remember that you can contact me through Discord, accessing my (Spanish) community: [República Gamer](https://discord.gg/BHkVhjJaCr).
