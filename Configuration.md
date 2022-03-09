@@ -1,16 +1,41 @@
-En este artículo se describen cada una de las claves de los ficheros de configuración del bot, tanto el comportamiento que modifican cómo los valores que pueden adoptar.
-
-> Se emplea un sistema clave-valor.
+This article describes each of the options in the bot's configuration files (found in the `configs/` directory), both the behavior they modify and the values they can take.
 
 ## automod.json
 This file controls the settings for the behavior of the bot's autonomous moderation system.
-| **Key**                     | **Default value** | **Possible values**                                                                                    | **Meaning**                                                                                                                     |
+| **Key**                     | **Default value** | **Possible values**                                                                                    | **Description**                                                                                                                     |
 |-----------------------------|-------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| newMemberTimeDelimiter      | `1800000`           | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) (ms) | The timestamp (in milliseconds) after which a member is no longer considered "new" to the guild.                                |
-| newSpammerMemberBanDuration | `1209600000`        | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) (ms) | Indicates the duration (in milliseconds) that the bans of people who have just joined the guild and who have spammed will last. |
+| newMemberTimeDelimiter      | `1800000`           | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The timestamp (in `milliseconds`) after which a member is no longer considered "new" to the guild.                                |
+| newSpammerMemberBanDuration | `1209600000`        | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Indicates the duration (in `milliseconds`) that the bans of people who have just joined the guild (defined on the `newMemberTimeDelimiter` key) and who have sent guild invites will last. |
 
 ## automodFilters.json
 This file controls the operation of each of the autonomous moderation filters to which messages sent by guild members are subjected.
+
+### Filters:
+| **Filter**   | **Description**                                                                                                                                                                                          |
+|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| swearWords   | It is responsible for filtering the messages that contain at least one of the words included in the [bannedWords.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#bannedwordsjson) file. |
+| invites      | Filters messages that contain invite links to other Discord servers.                                                                                                                                     |
+| uppercase    | Filters those messages whose use of capital letters exceeds the percentage and the minimum values configured.                                                                                            |
+| links        | It's task is to filter the links that members send to text channels.                                                                                                                                     |
+| massEmojis   | It is responsible for filtering messages that exceed a certain number of emojis (unicode or server).                                                                                                     |
+| massMentions | Filters messages that exceed a certain number of role mentions.                                                                                                                                          |
+| massSpoilers | Filters messages that exceed a certain number of spoilers.                                                                                                                                               |
+| repeatedText | It's task is to filter those messages that have repetitive text.                                                                                                                                         |
+
+### Common configurations:
+| **Key**        | **Default value** | **Possible values**                                                                                                                                                                                 | **Description**                                                                                                                                         |
+|----------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| status         | `false`           | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)                                                                                                 | Enables (`true`) or disables (`false`) the application of this filter.                                                                                  |
+| action         | `3`               | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)                                                                                                   | Chooses how the content of messages will be moderated:<br /> - `1`: Deletes the message.<br /> - `2`: Warns the member.<br /> - `3`: Deletes and warns. |
+| reason         | `N/A`   | [String]( https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String )                                                                                                 | Configures the reason the member is warned and/or noted in the infractions database.                                                                    |
+| bypassRoles    | `[]`              | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | List of roles to which the filter is not applied.                                                                                                       |
+| bypassChannels | `[]`              | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | List of channels in which the filter is not applied.                                                                                                    |
+
+### Specific configurations:
+| **Key**       | **Filter/s**                           | **Default value/s** | **Possible value/s**                                                                               | **Description**                                                           |
+|---------------|----------------------------------------|-------------------|---------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| minimumLength | uppercase                              | `50`              | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The minimum size (in `characters`) that a message must have to be filtered. |
+| quantity      | massEmojis, massMentions, massSpoilers | `20`, `5`, `10`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The limit of emojis, mentions and spoilers that a message can have.       |
 
 ## automodRules.json
 
