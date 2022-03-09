@@ -68,7 +68,7 @@ In this file the colors of the [embed](https://discord.com/developers/docs/resou
 ## [commands.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
 This is a list of options that define the behavior of the commands and their additional aliases, as well as who and from where they can be executed.
 
-### Common keys
+### Common keys:
 Keys common to all commands.
 | **Key**                 | **Data type**                                                                                                                                                                                       | **Default value/s**    | **Description**                                                                                                                                                                                                                                                                                   |
 |-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -80,8 +80,9 @@ Keys common to all commands.
 | blacklistedRoles        | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                   | A list of the IDs ([snowflakes](https://discord.com/developers/docs/reference#snowflakes)) of the roles that are __NOT__ allowed to use this command. |
 | additionalAliases       | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                   | A list of aliases (in addition to the built-in ones) through which the command can be invoked.                                                                                                                                                                                                    |
 
-### Specific keys
+### Specific keys:
 Specific keys of some commands.
+
 
 ## [guild.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/guild.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
