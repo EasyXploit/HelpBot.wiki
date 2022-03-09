@@ -66,8 +66,7 @@ In this file the colors of the [embed](https://discord.com/developers/docs/resou
 * `logging`: Is the one used for logging messages.
 
 ## [commands.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
-
+This is a list of options that define the behavior of the commands and their additional aliases, as well as who and from where they can be executed.
 
 ### Common keys
 Keys common to all commands.
