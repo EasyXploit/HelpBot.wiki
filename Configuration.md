@@ -90,6 +90,14 @@ Specific keys of some commands.
 | tempmute    | whitelistedRolesToUseUnlimitedTime | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                |                 |
 > This section is under development.
 
+
+## [customEmojis.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/customEmojis.json)
+Este fichero está diseñado para ser _cumplimentado automáticamente_ por el bot.<br />
+Aquí se almacenan los emojis que el bot carga en la guild y que son necesarios para el diseño de algunos [embeds](https://discord.com/developers/docs/resources/channel#embed-object).<br /><br />
+Si deseas reemplazar los emojis incorporados por otros emojis, puedes hacerlo de dos formas:
+* Colocando el ID ([snowflake](https://discord.com/developers/docs/reference#snowflakes)) del emoji de guild que desees, en el campo correspondiente.
+* Sustituyendo el fichero del emoji en [resources/emojis/](https://github.com/EasyXploit/HelpBot/tree/master/resources/emojis) (pero conservando el mismo nombre).
+
 ## [guild.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/guild.json)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec felis odio. Sed ut mi quis orci bibendum lacinia id vel lorem. Suspendisse porta ante egestas porttitor vestibulum. Sed commodo magna id mi hendrerit, ac convallis purus bibendum. Curabitur ornare tincidunt rutrum. Nam id lacinia turpis.
 
