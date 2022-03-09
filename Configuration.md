@@ -127,8 +127,13 @@ This settings defines the behavior of the bot regarding the experience point (xp
 > This section is under development.
 
 ## [levelingRewards.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/levelingRewards.json)
-Aquí se añade un listado que relaciona un nivel (obtenido mediante las recompensas de XP) y los roles que obtendrá el miembro al alcanzar dicho nivel.
-
+This list here relates a level (obtained through XP rewards) and the roles that the member will obtain upon reaching that level.
+<br />These are the properties that define a reward:<br />
+| **Key**       | **Data type**                                                                                                                                                                                       | **Default value** | **Description**                                                                                                                        |
+|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| requiredLevel | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)                                                                                                   | N/A               | The required lever to earn a reward.                                                                                                   |
+| roles         | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | List of role IDs ([snowflakes](https://discord.com/developers/docs/reference#snowflakes)) that are going to be rewarded to the member. |
+> You can add new rewards by creating new [objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) following the [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) specification.
 
 
 ## [music.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/music.json)
