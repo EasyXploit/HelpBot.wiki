@@ -1,5 +1,5 @@
-This article describes each of the options in the bot's configuration files (found in the [configs/](https://github.com/EasyXploit/HelpBot/tree/master/configs) directory), both the behavior they modify and the values they can take.<br /><br />
-For certain configurations, you will need to know the `IDs` of some members/roles/channels, which you can obtain by following [these instructions](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).<br />
+This article describes each of the options in the bot's configuration files (found in the [configs/](https://github.com/EasyXploit/HelpBot/tree/master/configs) directory), both the behavior they modify and the values they can take.<br />
+It is recommended not to modify the [cleanConfigs/](https://github.com/EasyXploit/HelpBot/tree/master/configs/cleanConfigs) subfolder, because it is a backup of the default configuration.<br /><br />For certain configurations, you will need to know the `IDs` of some members/roles/channels, which you can obtain by following [these instructions](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).<br />
 > **WARNING:** All the keys that have a default value must always have a valid value, or else the bot will have performance problems.
 
 ## [token.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/token.json)
