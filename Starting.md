@@ -4,7 +4,7 @@ Although the bot has been designed to be as simple as possible for the end user 
 For this same reason, we have designed this guide in the best possible way so that everyone can take advantage of this repository, and remember that if you have any questions about the installation process, you can use the "[Discussions]()" tab.
 
 ## 🖥 Prerequisites
-Since this bot is designed to work in a single [guild]() exclusively, the hardware requirements are quite low compared to other bots, although that will ultimately depend on how active your community is and how intensive the bot is used at the same time.<br />
+Since this bot is designed to work in a single [guild]() exclusively, the hardware requirements are quite low compared to other bots, although that will ultimately depend on how active your community is and how intensive the bot is used at the same time.<br /><br />
 The function that demands the most hardware resources is undoubtedly the playback of audio tracks, whether local or from `YouTube`, therefore the system requirements described below are adjusted to provide this function.
 
 ### System requierements
