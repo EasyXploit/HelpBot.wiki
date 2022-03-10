@@ -15,15 +15,24 @@ During the life cycle of this project, the bot has been hosted on an [AWS EC2]()
 * 2Mb/s bandwidth
 
 ### Node.js installation
-HelpBot is an application designed to run on a [Node.js](https://nodejs.org/en/) runtime.<br />
-Specifically, the version that we have verified that works perfectly for the bot is v17.5.0, although the libraries are perfectly compatible with versions of Node.js equal to or greater than v16.6.0.<br /><br />
-To install Node.js, you can follow this official tutorial:
+HelpBot is an application designed to run on a `Node.js` runtime. Specifically, the version that we have verified that works perfectly for the bot is `v17.5.0`, although the libraries are perfectly compatible with versions of Node.js equal to or greater than `v16.6.0`.<br /><br />
+You can download `Node.js` from here:
+* [Download Node.js](https://nodejs.org/en/).
+
+To install `Node.js`, you can follow this tutorials:
 * [How to install Node.js](https://nodejs.dev/learn/how-to-install-nodejs).
-https://nodejs.org/en/
+* [How To Install Node.js on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04) (unofficial).
+* [How To Install Node.js on Windows 10/11](https://www.lifewire.com/how-to-install-node-js-on-windows-4777480) (unofficial).
 
 ### FFMPEG installation
-Para algunos tipos de codificación de pistas de audio locales y remotas, el bot hace uso de la librería `FFMPEG`, la cual deberá estar instalada en el sistema (no es una dependencia del bot) y además de eso, añadidida cómo variable del entorno (esto último suele ocurrir automáticamente)
-https://www.ffmpeg.org/download.html
+For some types of local and remote audio track encoding, the bot makes use of the `FFMPEG` library, which must be installed on the system (not a bot dependency) and added as an environment variable.<br /><br />
+You can download `FFMPEG` from here:
+* [Download FFMPEG](https://www.ffmpeg.org/download.html).
+
+To install `FFMPEG`, you can follow this (unnoficial) tutorials:
+* [How to Install FFmpeg on Ubuntu 20.04](https://linuxize.com/post/how-to-install-ffmpeg-on-ubuntu-20-04/).
+* [How to Install FFmpeg on Windows 10/11](https://www.thewindowsclub.com/how-to-install-ffmpeg-on-windows-10).
+
 ## Clonning the repository
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
 
