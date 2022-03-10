@@ -21,7 +21,7 @@ You can download `Node.js` from here:
 
 To install `Node.js`, you can follow this tutorials:
 * [How to install Node.js](https://nodejs.dev/learn/how-to-install-nodejs).
-* [Installing Node.js (Windows & Linux)](https://discordjs.guide/preparations/#installing-node-js) (unofficial).
+* [Installing Node.js (Windows, Linux & Mac)](https://discordjs.guide/preparations/#installing-node-js) (unofficial).
 * [How To Install Node.js on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04) (unofficial).
 * [How To Install Node.js on Windows 10/11](https://www.lifewire.com/how-to-install-node-js-on-windows-4777480) (unofficial).
 
