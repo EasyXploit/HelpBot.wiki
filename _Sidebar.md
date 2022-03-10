@@ -1,7 +1,7 @@
 # Navigation
-### [[Home]]<br />
-### [[Starting]]<br />
-### [[Configuration]]<br />
-### [[Commands]]<br />
-### [[Preprogrammed scripts]]<br />
+### [[Home]]
+### [[Starting]]
+### [[Configuration]]
+### [[Commands]]
+### [[Preprogrammed scripts]]
 <br />
