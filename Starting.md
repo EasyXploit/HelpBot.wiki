@@ -64,21 +64,12 @@ Once you have obtained your bot's token, you will need to store it in the follow
 }
 ```
 
-## 🚀 Steps before the first boot
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
+## 🚀 Launching the bot
+Congratulations!! You are now ready to perform the first start of the bot.<br />
+To do this, you just have to execute, from the root folder of the bot, the command `npm start` (or `sudo npm start` if you're on Linux and don't have elevated privileges).<br />
+> Note that if you make any changes to the bot's configuration files, you'll need to restart the program, although we recommend that while you're configuring it to your liking, you use the `npm run devStart` (or `sudo run devStart` if you're on Linux and don't have elevated privileges) so that the bot automatically restarts every time you save a configuration file.
 
-### Mandatory configurations
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
+### Next steps
+We recommend you take a look at the article on [how to configure the bot](https://github.com/EasyXploit/HelpBot/wiki/Configuration) that we have written on this wiki, as well as review the article called "[Commands](https://github.com/EasyXploit/HelpBot/wiki/Commands)" to learn how to use the bot commands.
 
-### Run scripts
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
-
-## ⚙ Optional configurations
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
-
-## ❓ How to use the bot
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
-
-
-## 📒 More documentation
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
+**ENJOY TE BOT!!!** 🎉🎉🎉
