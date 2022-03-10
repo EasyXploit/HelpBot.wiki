@@ -34,10 +34,20 @@ To install `FFMPEG`, you can follow this (unnoficial) tutorials:
 * [How to Install FFmpeg on Windows 10/11](https://www.thewindowsclub.com/how-to-install-ffmpeg-on-windows-10).
 
 ## 💾 Clonning the repository
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
+In order to run the bot, you will have to download it to the same computer where you had previously installed `Node.js` and `FFMPEG`, so to do this you will have to clone a copy of the code from the repository using `git-clone` or direct download.<br /><br />
+
+Instructions for cloning the `master` branch:
+* If you have [Git](https://git-scm.com/) installed, you can do `git-clone` from [https://github.com/EasyXploit/HelpBot.git](https://github.com/EasyXploit/HelpBot.git).<br />
+* You can also directly download the `.zip` file of the code from [https://github.com/EasyXploit/HelpBot/archive/refs/heads/master.zip](https://github.com/EasyXploit/HelpBot/archive/refs/heads/master.zip) and unzip it.
+
+For more information, follow [this guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
 
 ### Downloading dependencies
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
+Once you have obtained your copy of the bot (and uncompressed if necessary), you will have to access the bot folder from a command line:
+* On Windows: By accessing the root folder of the bot, clicking on the address bar, typing `cmd` and pressing Enter.
+* On Linux (no interface): Using the [cd](https://en.wikipedia.org/wiki/Cd_(command)) command to arribe the root folder of the bot.
+
+Once you're in the folder, you'll need to use the `npm install` command to install the dependencies (or `sudo nppm install` if you're on Linux and don't have elevated privileges).
 
 ## 🤖 Creating an account for the bot
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
