@@ -4,7 +4,6 @@ Use the side navigation menu to navigate between the different articles in the w
 
 
 ### Articles of interest:
-* [[Home]].
 * [[Starting]].
 * [[Configuration]].
 * [[Commands]].
