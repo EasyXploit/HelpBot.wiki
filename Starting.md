@@ -42,10 +42,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut 
 
 ## More documentation
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
-
-
-Pendiente en la Wiki
-* [commands.json > Specific keys](https://github.com/EasyXploit/HelpBot/wiki/Configuration#specific-keys).
-* [xp.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#xpjson).
-* Navegación lateral personalizada.
-* ¿Pie/s de página?.
