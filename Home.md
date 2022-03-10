@@ -1,4 +1,12 @@
-Welcome to the HelpBot wiki!
+## Welcome to the HelpBot wiki!<br />
+Esta es la base de conocimiento acerca de todo lo que tiene que ver con HelpBot.<br />
+Utiliza el menú de navegación lateral para navegar entre los distintos artículos de la wiki.<br />
+
+
+### Navegación
+* [[Home]].
+* [[Starting]].
+* 
 
 Pendiente en la Wiki
 * [[Home]] page
