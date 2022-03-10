@@ -4,5 +4,5 @@
 ### [[Configuration]]
 ### [[Commands]]
 - [[Preprogrammed scripts]]
-  - [[Preprogrammed scripts#Integrated scripts]]
+  - [[Integrated scripts]]
 <br />
