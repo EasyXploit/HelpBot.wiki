@@ -11,7 +11,7 @@ The function that demands the most hardware resources is undoubtedly the playbac
 During the life cycle of this project, the bot has been hosted on an [AWS EC2](https://aws.amazon.com/ec2/?nc1=h_ls) instance of type [t2.micro](https://aws.amazon.com/ec2/instance-types/?nc1=h_ls) with an image of [Ubuntu](https://ubuntu.com/) `v20.04.4`, therefore the recommended system requirements are:
 * 1 CPU core
 * 1 GB of RAM
-* 8GB SSD storage
+* 8 GB SSD storage
 * 2Mb/s bandwidth
 
 ### Node.js installation
