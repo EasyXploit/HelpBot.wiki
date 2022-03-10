@@ -110,13 +110,6 @@ Specific keys of some commands.
 > This section is under development.
 
 
-## [customEmojis.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/customEmojis.json)
-This file is designed to be _automatically filled_ by the bot.<br />
-The emojis that the bot loads in the [guild](https://discord.com/developers/docs/resources/guild) and that are necessary for the design of some [embeds](https://discord.com/developers/docs/resources/channel#embed-object) are stored here.<br /><br />
-If you want to replace the built-in emojis with other server-emojis, you can do it in two ways:
-* Putting the ID ([snowflake](https://discord.com/developers/docs/reference#snowflakes)) of the server-emoji you want, in the corresponding field.
-* Replacing the emoji file in [resources/emojis/](https://github.com/EasyXploit/HelpBot/tree/master/resources/emojis) (but keeping the same name).
-
 ## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
 This settings defines the behavior of the bot regarding the experience point (xp) bonus system based on members activity in text and voice channels.
 | **Key**        | **Data type**                                                                                                                                                                                       | **Default value** | **Description**                                                                                                               |
