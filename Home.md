@@ -1,15 +1,11 @@
 ## Welcome to the HelpBot wiki!<br />
-Esta es la base de conocimiento acerca de todo lo que tiene que ver con HelpBot.<br />
-Utiliza el menú de navegación lateral para navegar entre los distintos artículos de la wiki.<br />
+This is the knowledge base about everything to do with HelpBot.<br />
+Use the side navigation menu to navigate between the different articles in the wiki.<br />
 
 
-### Navegación
+### Articles of interest:
 * [[Home]].
 * [[Starting]].
-* 
-
-Pendiente en la Wiki
-* [[Home]] page
-* [[Starting]] page
-* [commands.json > Specific keys](https://github.com/EasyXploit/HelpBot/wiki/Configuration#specific-keys) table.
-* [xp.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#xpjson) table.
+* [[Configuration]].
+* [[Commands]].
+* [[Preprogrammed scripts]].
