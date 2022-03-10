@@ -1,1 +1,2 @@
-If you need to talk with me about this repository, remember that you can contact me through Discord, accessing my (Spanish) community: [República Gamer](https://discord.gg/BHkVhjJaCr).
+In case you have any questions about how to use the bot, or anything else related to this repository, you can make use of the "[Discussions](https://github.com/EasyXploit/HelpBot/discussions)" section, and we will try to resolve your concerns as soon as possible. Also, because this repository will not receive any more updates (unless it is really necessary), the "Issues" tab is not enabled.<br />
+<br />
