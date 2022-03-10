@@ -48,13 +48,21 @@ Once you have obtained your copy of the bot (and uncompressed if necessary), you
 * On Windows: By accessing the root folder of the bot, clicking on the address bar, typing `cmd` and pressing Enter.
 * On Linux (no interface): Using the [cd](https://en.wikipedia.org/wiki/Cd_(command)) command to arribe the root folder of the bot.
 
-Once you're in the folder, you'll need to use the `npm install` command to install the dependencies (or `sudo nppm install` if you're on Linux and don't have elevated privileges).
+Once you're in the folder, you'll need to use the `npm install` command to install the dependencies (or `sudo npm install` if you're on Linux and don't have elevated privileges).
 
 ## 🤖 Creating an account for the bot
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
+Before you can start your bot, you need to access the [Discord developer portal](https://discord.com/developers/applications) and create a new "bot" type app.
+This will allow you to get a login `token` so that the bot can connect to a Discord account (bot account), and start receiving events from the websocket (such as messages).<br />
+
+* To do this, we recommend following [this Discord.js community guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html#your-token).
 
 ### Storing the token
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
+Once you have obtained your bot's token, you will need to store it in the following bot directory path: `configs/token.json` and paste it into the `key` field, just as shown below:
+```json
+{
+    "key":"YOUR-TOKEN-GOES-HERE"
+}
+```
 
 ## 🚀 Steps before the first boot
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
