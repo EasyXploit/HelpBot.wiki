@@ -33,7 +33,7 @@ To install `FFMPEG`, you can follow this (unnoficial) tutorials:
 * [How to Install FFmpeg on Ubuntu 20.04](https://linuxize.com/post/how-to-install-ffmpeg-on-ubuntu-20-04/).
 * [How to Install FFmpeg on Windows 10/11](https://www.thewindowsclub.com/how-to-install-ffmpeg-on-windows-10).
 
-## Clonning the repository
+## 💾 Clonning the repository
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed et placerat mi. Ut scelerisque, diam ac vehicula viverra, orci augue interdum justo, nec rutrum enim metus a velit. Suspendisse ullamcorper ex sed eleifend rhoncus. Cras efficitur accumsan aliquam. Integer fermentum velit enim, id vestibulum justo venenatis eu.
 
 ### Downloading dependencies
