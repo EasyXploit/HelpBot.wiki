@@ -12,7 +12,7 @@ During the life cycle of this project, the bot has been hosted on an [AWS EC2](h
 * 1 CPU core
 * 1 GB of RAM
 * 8 GB SSD storage
-* 2Mb/s bandwidth
+* 2 Mb/s bandwidth
 
 ### Node.js installation
 HelpBot is an application designed to run on a `Node.js` runtime. Specifically, the version that we have verified that works perfectly for the bot is `v17.5.0`, although the libraries are perfectly compatible with versions of Node.js equal to or greater than `v16.6.0`.<br /><br />
