@@ -72,4 +72,4 @@ To do this, you just have to execute, from the root folder of the bot, the comma
 ### Next steps
 We recommend you take a look at the article on [how to configure the bot](https://github.com/EasyXploit/HelpBot/wiki/Configuration) that we have written on this wiki, as well as review the article called "[Commands](https://github.com/EasyXploit/HelpBot/wiki/Commands)" to learn how to use the bot commands.<br /><br />
 
-**ENJOY TE BOT!!!** 🎉🎉🎉
+**ENJOY THE BOT!!!** 🎉🎉🎉
