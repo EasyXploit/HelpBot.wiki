@@ -109,7 +109,6 @@ Specific keys of some commands.
 | slowmode    | unlimitedTime | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                | Roles on this list are allowed to activate slow mode indefinitely.                |
 | tempban, tempmute    | unlimitedTime | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                | This list indicates who can apply temporary sanctions of the duration they want.                |
 | infractions, userinfo    | canSeeAny| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                | It is the list of roles that can query the data of all members.                |
-> This section is under development.
 
 
 ## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
