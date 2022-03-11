@@ -1,6 +1,6 @@
 ## 📖 Welcome to the start guide!
 
-Although the bot has been designed to be as simple as possible for the end user (within the limitations of its own design philosophy), it is possible that if you have never worked with [Node.js](https://nodejs.org/en/) or [Discord bots](https://discord.com/developers/docs/intro) before, you may feel lost when you start using it.<br /><br />
+Although the bot has been designed to be as simple as possible for the end user (within the limitations of its own design philosophy), it is possible that if you have never worked with [Node.js](https://nodejs.org/en/) or [Discord bots](https://discord.com/developers/docs/intro) before, you may feel lost when start using it.<br /><br />
 For this same reason, we have designed this guide in the best possible way so that everyone can take advantage of this repository, and remember that if you have any questions about the installation process, you can use the "[Discussions](https://github.com/EasyXploit/HelpBot/discussions)" tab.
 
 ## 🖥 Prerequisites
@@ -8,7 +8,7 @@ Since this bot is designed to work in a single [guild](https://discord.com/devel
 The function that demands the most hardware resources is undoubtedly the playback of audio tracks, whether local or from `YouTube`, therefore the system requirements described below are adjusted to provide this function.
 
 ### System requierements
-During the life cycle of this project, the bot has been hosted on an [AWS EC2](https://aws.amazon.com/ec2/?nc1=h_ls) instance of type [t2.micro](https://aws.amazon.com/ec2/instance-types/?nc1=h_ls) with an image of [Ubuntu](https://ubuntu.com/) `v20.04.4`, therefore the recommended system requirements are:
+During the life cycle of this project, the bot has been hosted on an [AWS EC2](https://aws.amazon.com/ec2/?nc1=h_ls) instance of type [t2.micro](https://aws.amazon.com/ec2/instance-types/?nc1=h_ls) with an image of [Ubuntu](https://ubuntu.com/) `v20.04.4`, therefore the minimum system requirements are:
 * 1 CPU core
 * 1 GB of RAM
 * 8 GB SSD storage
