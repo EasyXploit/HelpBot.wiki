@@ -1,6 +1,6 @@
 ## 📖 Welcome to the start guide!
 
-Although the bot has been designed to be as simple as possible for the end user (within the limitations of its own design philosophy), it is possible that if you have never worked with [Node.js](https://nodejs.org/en/) or [Discord bots](https://discord.com/developers/docs/intro) before, you may feel lost when start using it.<br /><br />
+Although the bot has been designed to be as simple as possible for the end user (within the limitations of its own design philosophy), it is possible that if you have never worked with [Node.js](https://nodejs.org/en/) or [Discord bots](https://discord.com/developers/docs/intro) before, you may feel lost when you start using it.<br /><br />
 For this same reason, we have designed this guide in the best possible way so that everyone can take advantage of this repository, and remember that if you have any questions about the installation process, you can use the "[Discussions](https://github.com/EasyXploit/HelpBot/discussions)" tab.
 
 ## 🖥 Prerequisites
