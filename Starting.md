@@ -70,6 +70,6 @@ To do this, you just have to execute, from the root folder of the bot, the comma
 > Note that if you make any changes to the bot's configuration files, you'll need to restart the program, although we recommend that while you're configuring it to your liking, you use the `npm run devStart` (or `sudo run devStart` if you're on Linux and don't have elevated privileges) so that the bot automatically restarts every time you save a configuration file.
 
 ### Next steps
-We recommend you take a look at the article on [how to configure the bot](https://github.com/EasyXploit/HelpBot/wiki/Configuration) that we have written on this wiki, as well as review the article called "[Commands](https://github.com/EasyXploit/HelpBot/wiki/Commands)" to learn how to use the bot commands.
+We recommend you take a look at the article on [how to configure the bot](https://github.com/EasyXploit/HelpBot/wiki/Configuration) that we have written on this wiki, as well as review the article called "[Commands](https://github.com/EasyXploit/HelpBot/wiki/Commands)" to learn how to use the bot commands.<br /><br />
 
 **ENJOY TE BOT!!!** 🎉🎉🎉
