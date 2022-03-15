@@ -64,6 +64,12 @@ Once you have obtained your bot's token, you will need to store it in the follow
 }
 ```
 
+### Privileged intents
+The bot makes use of a series of [Privileged Gateway Intents](https://discord.com/developers/docs/topics/gateway#gateway-intents) that are necessary for its correct operation, and that must be activated from the [Discord developer portal](https://discord.com/developers/applications), so you must access the bot page in the "[my applications](https://discord.com/developers/applications)" of said portal, and from the "bot" section in the application, you will have to enable the following options:
+* `Presence Intent`.
+* `Server Members Intent`.
+* `Message Content Intent`.
+
 ## 🚀 Launching the bot
 Congratulations!! You are now ready to perform the first start of the bot.<br />
 To do this, you just have to execute, from the root folder of the bot, the command `npm start` (or `sudo npm start` if you're on Linux and don't have elevated privileges).<br />
