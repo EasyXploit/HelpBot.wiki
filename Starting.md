@@ -56,6 +56,8 @@ This will allow you to get a login `token` so that the bot can connect to a Disc
 
 * To do this, we recommend following [this Discord.js community guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html#your-token).
 
+We recommend unchecking the "Public Bot" slider, to prevent others from adding the bot to other [guilds](https://discord.com/developers/docs/resources/guild) without your consent.<br />
+
 ### Storing the token
 Once you have obtained your bot's token, you will need to store it in the following bot directory path: `configs/token.json` and paste it into the `key` field, just as shown below:
 ```json
@@ -69,6 +71,11 @@ The bot makes use of a series of [Privileged Gateway Intents](https://discord.co
 * `Presence Intent`.
 * `Server Members Intent`.
 * `Message Content Intent`.
+
+## ➕ Joining the bot
+In order to interact with the bot, you will need to add it to ONE AND ONLY ONE [guild](https://discord.com/developers/docs/resources/guild) (server).<br/>
+To do this, you will have to go, within the [Discord developer portal](https://discord.com/developers/applications), to the `OAuth2 > URL Generator` section, select the `bot` option in the `Scopes` box, and in the `Bot Permissions` box that will appear, click the `Administrator` checkbox.<br /><br />
+Once you have done the above, in the final field called `Generated URL` the URL to invite the bot will appear, which will be the one you have to open in a new tab of your browser in order to authorize the bot access to the [guild](https://discord.com/developers/docs/resources/guild) you want.
 
 ## 🚀 Launching the bot
 Congratulations!! You are now ready to perform the first start of the bot.<br />
