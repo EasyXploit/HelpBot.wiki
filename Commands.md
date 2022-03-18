@@ -11,11 +11,10 @@ The syntax notation of these commands follows the following rules:
 > In this article, the command syntax is described using the default `!` prefix, although this may be different if you have set a different prefix, as detailed in the ["Configuration > main.json"](https://github.com/EasyXploit/HelpBot/wiki/Configuration#mainjson) section.
 
 ### Information
-| **Command** | **Aliases**   | **Syntax**  | **Description**                                                |
-|-------------|---------------|-------------|----------------------------------------------------------------|
-| help        | info, support | `!help`     | Shows the help document and general information about the bot. |
-| commands    | cmds          | `!commands` | It shows a list with the bot's commands.                       |
-| ping        | status        | `ping`      | Provides information about the state of the bot.               |
+| **Command** | **Aliases**    | **Syntax** | **Description**                                   |
+|-------------|----------------|------------|---------------------------------------------------|
+| help        | commands, cmds | `!help`    | It shows a list with the bot's commands.          |
+| ping        | status         | `!ping`    | Provides information about the state of the bot.  |
 
 ### Leveling
 | **Command** | **Aliases** | **Syntax**                                                                             | **Description**                                                                                                                                                                                                                                                                                                 |
