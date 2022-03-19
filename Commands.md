@@ -30,11 +30,11 @@ The syntax notation of these commands follows the following rules:
 | rmwarn      | pardon      | `!rmwarn <@member\| id> <warn ID \| "all"> [reason]`                                  | To remove a warning (or all) to a member.                            |
 | infractions | warns       | `!infractions [@member \| id]`                                                        | It shows a list with the warns of a member and their respective IDs. |
 | slowmode    | slow        | `!slowmode <off \| seconds (5-30)> [reason]`                                          | Activates slow mode on a text channel.                               |
-| tempmute    |             | `!tempmute <@member\| id> <"seconds"S \| "minutes"M \| "hours"H \| "days"D> [reason]` | Temporarily mutes a member from text and voice channels.             |
+| tempmute    |             | `!tempmute <@member\| id> <seconds"S" \| minutes"M" \| hours"H" \| days"D"> [reason]` | Temporarily mutes a member from text and voice channels.             |
 | mute        |             | `!mute <@member\| id> [reason]`                                                       | Mutes a member from text and voice channels.                         |
 | unmute      |             | `!unmute <@member\| id> [reason]`                                                     | Unsilences a member.                                                 |
 | kick        |             | `!kick <@member\| id> [reason]`                                                       | Kicks a member.                                                      |
-| tempban     |             | `!tempban <@member\| id> <"seconds"S \| "minutes"M \| "hours"H \| "days"D> [reason]`  | Bans temporarily a member.                                           |
+| tempban     |             | `!tempban <@member\| id> <seconds"S" \| minutes"M" \| hours"H" \| days"D"> [reason]`  | Bans temporarily a member.                                           |
 | ban         |             | `!ban <@member\| id> [reason]`                                                        | Bans a member.                                                       |
 | softban     |             | `!softban <@member\| id> <days (1-7)> [reason]`                                       | Bans a member, deleting _X_ days worth of messages from him.         |
 | unban       |             | `!unban <@member\| id> [reason]`                                                      | Unbans a member.                                                     |
