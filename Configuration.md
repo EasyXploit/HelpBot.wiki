@@ -19,7 +19,9 @@ These are the main settings of the bot, and they determine fundamental aspects o
 | loadMention   | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | `true`                | Enables (`true`) or disables (`false`) a mention in the debug channel that tells the [guild](https://discord.com/developers/docs/resources/guild) owner that the bot has started successfully.                                                                                           |
 
 ## [dynamic.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/dynamic.json)
-This configuration file is designed for the bot to AUTOMATICALLY store information needed for it's functioning, and should not be changed unless you know what you are doing, as it can cause serious malfunctions.
+This configuration file is designed for the bot to AUTOMATICALLY store information needed for it's functioning.
+> **WARNING:** Should not be changed unless you know what you are doing, as it can cause serious malfunctions.
+
 | **Key**                     | **Default value** | **Data type**                                                                                    | **Description**                                                                                                                     |
 |-----------------------------|-------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
 | homeGuild             | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | None                | Stores the ID ([snowflake](https://discord.com/developers/docs/reference#snowflakes)) of the [guild](https://discord.com/developers/docs/resources/guild) the bot is attached to. |
