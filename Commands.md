@@ -13,7 +13,7 @@ The syntax notation of these commands follows the following rules:
 ### Information
 | **Command** | **Aliases**    | **Syntax** | **Description**                                   |
 |-------------|----------------|------------|---------------------------------------------------|
-| help        | commands, command, cmds, cmd, ? | `!help [command name]`    | It shows a list with the bot's commands.          |
+| help        | commands, command, cmds, cmd, ? | `!help [command name]`    | It shows a list with the bot's commands, or the help for a single one.          |
 | ping        | status         | `!ping`    | Provides information about the state of the bot.  |
 
 ### Leveling
