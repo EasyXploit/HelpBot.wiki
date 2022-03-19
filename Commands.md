@@ -26,7 +26,7 @@ The syntax notation of these commands follows the following rules:
 ### Moderation
 | **Command** | **Aliases** | **Syntax**                                                                            | **Description**                                                      |
 |-------------|-------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| warn        |             | `!warn <@member\| id> [reason]`                                                       | Adds a warning to the member.                                        |
+| warn        |             | `!warn <@member\| id> <reason>`                                                       | Adds a warning to the member.                                        |
 | rmwarn      | pardon      | `!rmwarn <@member\| id> <warn ID \| "all"> [reason]`                                  | To remove a warning (or all) to a member.                            |
 | infractions | warns       | `!infractions [@member \| id]`                                                        | It shows a list with the warns of a member and their respective IDs. |
 | slowmode    | slow        | `!slowmode <off \| seconds (5-30)> [reason]`                                          | Activates slow mode on a text channel.                               |
