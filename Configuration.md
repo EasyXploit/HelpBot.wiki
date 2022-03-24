@@ -100,6 +100,7 @@ In this file the colors of the [embed](https://discord.com/developers/docs/resou
 * `information`: It is used for informative messages.
 * `logging`: Is the one used for logging messages.
 * `mutedRole`: Is the color of the role used to mute members.
+* `polls`: Is the color of the polls embeds.
 
 ## [commands.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/commands.json)
 This is a list of options that define the behavior of the commands and their additional aliases, as well as who and from where they can be executed.
