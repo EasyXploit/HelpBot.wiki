@@ -29,7 +29,7 @@ The syntax notation of these commands follows the following rules:
 | warn        |             | `!warn <@member\| id> <reason>`                                                       | Adds a warning to the member.                                        |
 | rmwarn      | pardon      | `!rmwarn <@member\| id> <warn ID \| "all"> [reason]`                                  | To remove a warning (or all) to a member.                            |
 | infractions | warns       | `!infractions [@member \| id]`                                                        | It shows a list with the warns of a member and their respective IDs. |
-| slowmode    | slow        | `!slowmode <"off" \| seconds (5-30)> [reason]`                                          | Activates slow mode on a text channel.                               |
+| slowmode    | slow        | `!slowmode <"off" \| seconds> [reason]`                                          | Activates slow mode on a text channel.                               |
 | tempmute    |             | `!tempmute <@member\| id> <seconds"S" \| minutes"M" \| hours"H" \| days"D"> [reason]` | Temporarily mutes a member from text and voice channels.             |
 | mute        |             | `!mute <@member\| id> [reason]`                                                       | Mutes a member from text and voice channels.                         |
 | unmute      |             | `!unmute <@member\| id> [reason]`                                                     | Unsilences a member.                                                 |
