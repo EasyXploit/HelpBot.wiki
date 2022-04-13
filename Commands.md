@@ -43,7 +43,7 @@ The syntax notation of these commands follows the following rules:
 | **Command** | **Aliases** | **Syntax**                               | **Description**                                                                                               |
 |-------------|-------------|------------------------------------------|---------------------------------------------------------------------------------------------------------------|
 | join        | j           | `!join`                                  | Connects the bot to your voice channel.                                                                       |
-| leave       | le          | `!leave`                                 | Causes the bot to leave your voice channel.                                                                   |
+| leave       | le, stop          | `!leave`                                 | Causes the bot to leave your voice channel.                                                                   |
 | play        | p, resume   | `!play [YouTube URL \| search term]`     | Searchs for a song or playlist by name or YouTube URL, or if you don't provide parameters, resumes the queue. |
 | playskip    | ps          | `!playskip <YouTube URL \| search term>` | Searchs for a song or playlist by name or YouTube URL, and skips the actual track.                            |
 | sound       | snd         | `!sound [sound name \| "list"]`          | Plays a .mp3 file from the `media/audios` folder, or shows a list of them.                                    |
