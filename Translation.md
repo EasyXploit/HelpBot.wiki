@@ -24,3 +24,11 @@ Once you have everything translated, you must configure the `language` key of th
 ### Comodines
 Son obligatorios: {{}}
 * 
+
+
+`{{}}`
+` `` `
+`****`
+`____`
+`__`
+`\"\"`
