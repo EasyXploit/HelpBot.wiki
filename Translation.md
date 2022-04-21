@@ -24,7 +24,7 @@ Once you have everything translated, you must configure the `language` key of th
 ### Comodines
 Son obligatorios: {{}}
 * 
-
+Se recomienda mantener todos los signos de puntuación, la distinción actual entre mayúsculas y minúsculas, el espaciado, el formato markdown, los saltos de línea y los caracteres escapados.
 
 `{{}}`
 ` `` `
