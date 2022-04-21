@@ -1,4 +1,4 @@
-The bot has been designed to work in multiple languages, displaying the dialogs (both console and user interactions) in one of the languages available in the directory [./resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales) and configured in the file [./configs/main.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/main.json).
+The bot has been designed to work in multiple languages, displaying the dialogs (both console and user interactions) in one of the languages available in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales) and configured in the file [/configs/main.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/main.json).
 
 
 ## Supported languages
