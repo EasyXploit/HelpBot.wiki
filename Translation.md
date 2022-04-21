@@ -9,12 +9,16 @@ To set the bot's language to something other than English (by default), you must
 | Spanish  | `es` | [EasyXploit](https://github.com/EasyXploit) |
 
 
-## Idiomas adicionales
-Puedes añadir traducciones adicionales que hayas realizado tú mismo, creando una copia de alguno de los idiomas 
+## Additional languages
+You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [./resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (we recommend following the [ISO 639-1 standard](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)), respecting the `.json` extension of the file and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
 
-La nomenclatura de los idiomas preinstalados sigue la estandarización ISO 639-1, aunque no es requisito para añadir nuevos ficheros de idiomas.
-Puedes crear tus propios idiomas
+For example, a translation from __English to Spanish__ would look like this:
+* Original in English:<br />
+`"configError": "Error loading command"`<br />
 
-### Reglas a seguir
+* Translated to Spanish:<br />
+`"configError": "Error al cargar el comando"`
 
+### Comodines
+Son obligatorios: {{}}
 * 
