@@ -19,6 +19,8 @@ For example, a translation from __English to Spanish__ would look like this:
 * Translated to Spanish:<br />
 `"configError": "Error al cargar el comando"`
 
+Once you have everything translated, you must configure the `language` key of the file [./configs/main.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/main.json) with the name of the language file you created (without the `.json` extension), and after restarting the bot, it will start using the new language.
+
 ### Comodines
 Son obligatorios: {{}}
 * 
