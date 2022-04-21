@@ -9,7 +9,7 @@ To set the bot's language to something other than English (by default), you must
 | Spanish  | `es` | [EasyXploit](https://github.com/EasyXploit) |
 
 ## Additional languages
-You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [./resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (we recommend following the [ISO 639-1 standard](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
+You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (we recommend following the [ISO 639-1 standard](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
 
 For example, a translation from __English to Spanish__ would look like this:
 * Original in English:<br />
@@ -20,7 +20,7 @@ For example, a translation from __English to Spanish__ would look like this:
 
 > It is recommended to keep all punctuation marks (`.`, `,` ...), special characters (`[`, `{`, `:`, ...), current case sensitivity, spacing, [Markdown](https://en.wikipedia.org/wiki/Markdown) formatting (`**`, ` `` `, `__`, ...), line breaks (`\n`) and escaped characters (`\"`).
 
-Once you have everything translated, you must configure the `language` key of the file [./configs/main.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/main.json) with the name of the language file you created (without the `.json` extension), and after restarting the bot, it will start using the new language.<br /><br />
+Once you have everything translated, you must configure the `language` key of the file [/configs/main.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/main.json) with the name of the language file you created (without the `.json` extension), and after restarting the bot, it will start using the new language.<br /><br />
 
 ### Wildcards
 The content of some parts of the dialogs can vary depending on the situation, so for those parts that change (such as usernames, dates or mentions) the bot makes use of **wildcards**, which are reserved words that they are enclosed in double brackets `{{}}`, so that if, for example, a field contains the string `{{memberTag}}`, once the program is executed, this string will be changed to the tag of the member in question, being of the form `someMember#1234`.<br />
