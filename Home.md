@@ -7,4 +7,5 @@ Use the side navigation menu to navigate between the different articles in the w
 * [[Starting]].
 * [[Configuration]].
 * [[Commands]].
+* [[Translation]].
 * [[Preprogrammed scripts]].
