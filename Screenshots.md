@@ -1,0 +1,1 @@
+En esta sección se muestran algunas capturas de pantalla del funcionamiento de los distintos módulos del bot
