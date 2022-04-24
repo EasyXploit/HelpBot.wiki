@@ -49,7 +49,7 @@ The syntax notation of these commands follows the following rules:
 | sound       | snd         | `!sound [sound name \| "list"]`          | Plays a .mp3 file from the `media/audios` folder, or shows a list of them.                                    |
 | skip        | s           | `!skip [amount \| "all"]`                | Skips the current track, or a specified amount.                                                               |
 | pause       |             | `!pause`                                 | Pauses the playback queue.                                                                                    |
-| nowplaying  | np          | `!nowplaying`                            | Shows information about the current track.                                                                    |
+| nowplaying  | np, now          | `!nowplaying`                            | Shows information about the current track.                                                                    |
 | queue       | q           | `!queue [page number]`                   | Shows the tracks that are in the queue.                                                                       |
 | clear       | cls         | `!clear`                                 | Empties the playback queue.                                                                                   |
 | move        | mv          | `!move <position 1> <position 2>`        | Modifies the position of a track in the queue.                                                                |
