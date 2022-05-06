@@ -203,8 +203,8 @@ This file allows you to create timed messages to be sent to certain text channel
 ### Property: embed.fields
 | **Key** | **Mandatory?** | **Data type**                                                                                       | **Description**                                                                                    |
 |---------|----------------|-----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| name    | Yes            | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Adds a title to the field.                                                                         |
-| value   | Yes            | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Adds the content to the field.                                                                     |
+| name    | Yes            | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Adds a title to the field. It supports the following placeholders: `{{serverName}}` to dynamically fill in the server name, and `{{memberCount}}` to dynamically fill in the number of members.                                                                         |
+| value   | Yes            | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Adds the content to the field. It supports the following placeholders: `{{serverName}}` to dynamically fill in the server name, and `{{memberCount}}` to dynamically fill in the number of members.                                                                    |
 | inline  | No             | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | Shows (`true`) or not (`false`) the field inline with the other fields instead of on another line. |
 
 ### Property: linkButton
