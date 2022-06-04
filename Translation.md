@@ -9,7 +9,7 @@ To set the bot's language to something other than English (by default), you must
 | Spanish  | `es` | [EasyXploit](https://github.com/EasyXploit) |
 
 ## Additional languages
-You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (we recommend following the [ISO 639-1 standard](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
+You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (following the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes [supported by Discord](https://discord.com/developers/docs/reference#locales)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
 
 For example, a translation from __English to Spanish__ would look like this:
 * Original in English:<br />
