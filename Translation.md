@@ -5,8 +5,8 @@ The bot has been designed to work in multiple languages, displaying the dialogs 
 To set the bot's language to something other than English (by default), you must modify the `language` key in the configuration file [main.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#mainjson) and place in that field any of the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes from the list shown below:
 | Language | Code | Author                                      |
 |----------|------|---------------------------------------------|
-| English  | `en` | [EasyXploit](https://github.com/EasyXploit) |
-| Spanish  | `es` | [EasyXploit](https://github.com/EasyXploit) |
+| English  | `en-US` | [EasyXploit](https://github.com/EasyXploit) |
+| Spanish  | `es-ES` | [EasyXploit](https://github.com/EasyXploit) |
 
 ## Additional languages
 You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (following the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes [supported by Discord](https://discord.com/developers/docs/reference#locales)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
