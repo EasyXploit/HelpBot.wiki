@@ -118,12 +118,12 @@ This is a list of options that define the behavior of interaction commands (thos
 | ignored         | [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) | `N/A`             | The names of the commands that will be ignored when keeping them updated against the Discord API.                                                                                                                                                                                                                                     |
 
 ### Properties: chatCommands, messageCommand & userCommands
-Keys common to all commands of all types.
+Keys common to all commands of all types:
 | **Key**                 | **Data type**                                                                                                                                                                                       | **Default value/s**    | **Description**                                                                                                                                                                                                                                                                                   |
 |-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | enabled                 | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)                                                                                                 | `true` or `false`      | Defines whether the command is enabled (`true`) or fully disabled (`false`).                                                                                                                                                                                                                            |
 
-Specific keys of some commands.
+Specific keys of some commands:
 | **Command/s** | **Key**                            | **Data type**                                                                                                                                                                                       | **Default value/s** | **Description** |
 |-------------|------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|-----------------|
 | dm          | anonynmousMode   | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                | It is the list of roles that can send private messages in anonymous mode.                |
@@ -139,6 +139,12 @@ Specific keys of some commands.
 
 ### Property: ignored
 If you are going to use the same Discord account that uses this bot in conjunction with one or more bots, you may need to prevent this bot from modifying the commands of the rest, so by means of this configuration you can indicate the names of the commands to ignore.
+
+| **Key**        | **Data type/s**                                                                                                                                                                                     | **Default value** | **Meaning**                                             |
+|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------------------------------------------|
+| chatCommands   | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | The forward slash `/` commands that will be ignored.    |
+| messageCommand | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | The message context menu commands that will be ignored. |
+| userCommands   | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | The user context menu commands that will be ignored.    |
 
 ## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
 This settings defines the behavior of the bot regarding the experience point (xp) bonus system based on members activity in text and voice channels.
