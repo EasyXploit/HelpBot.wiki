@@ -13,7 +13,6 @@ The syntax notation of these commands follows the following rules:
 ### Information
 | **Command** | **Aliases**    | **Syntax** | **Description**                                   |
 |-------------|----------------|------------|---------------------------------------------------|
-| help        | commands, command, cmds, cmd, ? | `!help [command name]`    | It shows a list with the bot's commands, or the help for a single one.          |
 | ping        | status         | `!ping`    | Provides information about the state of the bot.  |
 
 ### Leveling
@@ -34,9 +33,7 @@ The syntax notation of these commands follows the following rules:
 | mute        |             | `!mute <@member\| id> [reason]`                                                       | Mutes a member from text and voice channels.                         |
 | unmute      |             | `!unmute <@member\| id> [reason]`                                                     | Unsilences a member.                                                 |
 | kick        |             | `!kick <@member\| id> [reason]`                                                       | Kicks a member.                                                      |
-| tempban     |             | `!tempban <@member\| id> <seconds"S" \| minutes"M" \| hours"H" \| days"D"> [reason]`  | Bans temporarily a member.                                           |
 | ban         |             | `!ban <@member\| id> [reason]`                                                        | Bans a member.                                                       |
-| softban     |             | `!softban <@member\| id> <days (1-7)> [reason]`                                       | Bans a member, deleting _X_ days worth of messages from him.         |
 | unban       |             | `!unban <@member\| id> [reason]`                                                      | Unbans a member.                                                     |
 
 ### Music
@@ -55,6 +52,7 @@ The syntax notation of these commands follows the following rules:
 | move        | mv          | `!move <position 1> <position 2>`        | Modifies the position of a track in the queue.                                                                |
 | remove      | rm          | `!remove <position \| "all">`            | Removes a track from the play queue.                                                                          |
 | replay      | rp          | `!replay`                                | Replays the current track from the beginning.                                                                 |
+| resume      | rs          | `!resume`                                | Resumes the reproduction queue.                                                                 |
 | loop        | l           | `!loop`                                  | Loops the current track.                                                                                      |
 | loopqueue   | lq          | `!loopqueue`                             | Loops the playback queue.                                                                                     |
 | shuffle     | sh          | `!shuffle`                               | Activates shuffle mode in the play queue.                                                                     |
