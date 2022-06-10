@@ -2,65 +2,65 @@ These are the slash commands `/` that **HelpBot** has, and whose permissions and
 
 
 ### Information
-| **Command** | **Aliases**    | **Syntax** | **Description**                                   |
-|-------------|----------------|------------|---------------------------------------------------|
-| ping        | status         | `!ping`    | Provides information about the state of the bot.  |
+| **Command** | **Description**                                   |
+|-------------|---------------------------------------------------|
+| ping        | Provides information about the state of the bot.  |
 
 ### Leveling
-| **Command** | **Aliases** | **Syntax**                                                                             | **Description**                                                                                                                                                                                                                                                                                                 |
-|-------------|-------------|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| leaderboard | levels      | `!leaderboard [page number]`                                                           | It shows the guild XP leaderboard.                                                                                                                                                                                                                                                                              |
-| stats | rank | level | lvl      | `!rank [@member \| id]`                                                           | Shows your or another member's XP stats.                                                                                                                                                                                                                                                                              |
-| xp          | modifyxp    | `!xp <@member\| id> <"set" \| "add" \| "addrandom" \| "remove" \| "clear"> <quantity>` | Modifies the amount of XP of a member.<br /> - **set**: Assigns a specific amount.<br /> - **add**: Adds a certain amount.<br /> - **addrandom**: Adds the XP corresponding to _X_ number of messages.<br /> - **remove**: Removes a certain amount of XP.<br /> - **clear**: Initializes the member's XP to 0. |
+| **Command** | **Description**                                                                                                                                                                                                                                                                                                 |
+|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| leaderboard | It shows the guild XP leaderboard.                                                                                                                                                                                                                                                                           |
+| stats       | Shows your or another member's XP stats.                                                                                                                                                                                                                                                                              |
+| xp          |  Modifies the amount of XP of a member.<br /> - **set**: Assigns a specific amount.<br /> - **add**: Adds a certain amount.<br /> - **addrandom**: Adds the XP corresponding to _X_ number of messages.<br /> - **remove**: Removes a certain amount of XP.<br /> - **clear**: Initializes the member's XP to 0. |
 
 ### Moderation
-| **Command** | **Aliases** | **Syntax**                                                                            | **Description**                                                      |
-|-------------|-------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| warn        |             | `!warn <@member\| id> <reason>`                                                       | Adds a warning to the member.                                        |
-| rmwarn      | pardon      | `!rmwarn <@member\| id> <warn ID \| "all"> [reason]`                                  | To remove a warning (or all) to a member.                            |
-| infractions | warns       | `!infractions [@member \| id]`                                                        | It shows a list with the warns of a member and their respective IDs. |
-| slowmode    | slow        | `!slowmode <"off" \| seconds> [reason]`                                          | Activates slow mode on a text channel.                               |
-| tempmute    |             | `!tempmute <@member\| id> <seconds"S" \| minutes"M" \| hours"H" \| days"D"> [reason]` | Temporarily mutes a member from text and voice channels.             |
-| mute        |             | `!mute <@member\| id> [reason]`                                                       | Mutes a member from text and voice channels.                         |
-| unmute      |             | `!unmute <@member\| id> [reason]`                                                     | Unsilences a member.                                                 |
-| kick        |             | `!kick <@member\| id> [reason]`                                                       | Kicks a member.                                                      |
-| ban         |             | `!ban <@member\| id> [reason]`                                                        | Bans a member.                                                       |
-| unban       |             | `!unban <@member\| id> [reason]`                                                      | Unbans a member.                                                     |
+| **Command** | **Description**                                                      |
+|-------------|----------------------------------------------------------------------|
+| warn        | Adds a warning to the member.                                        |
+| rmwarn      | To remove a warning (or all) to a member.                            |
+| infractions | It shows a list with the warns of a member and their respective IDs. |
+| slowmode    | Activates slow mode on a text channel.                               |
+| tempmute    | Temporarily mutes a member from text and voice channels.             |
+| mute        | Mutes a member from text and voice channels.                         |
+| unmute      | Unsilences a member.                                                 |
+| kick        | Kicks a member.                                                      |
+| ban         | Bans a member.                                                       |
+| unban       | Unbans a member.                                                     |
 
 ### Music
-| **Command** | **Aliases** | **Syntax**                               | **Description**                                                                                               |
-|-------------|-------------|------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| join        | j           | `!join`                                  | Connects the bot to your voice channel.                                                                       |
-| leave       | le, stop          | `!leave`                                 | Causes the bot to leave your voice channel.                                                                   |
-| play        | p, resume   | `!play [YouTube URL \| search term]`     | Searchs for a song or playlist by name or YouTube URL, or if you don't provide parameters, resumes the queue. |
-| playskip    | ps          | `!playskip <YouTube URL \| search term>` | Searchs for a song or playlist by name or YouTube URL, and skips the actual track.                            |
-| sound       | snd         | `!sound [sound name \| "list"]`          | Plays a .mp3 file from the `media/audios` folder, or shows a list of them.                                    |
-| skip        | s           | `!skip [amount \| "all"]`                | Skips the current track, or a specified amount.                                                               |
-| pause       |             | `!pause`                                 | Pauses the playback queue.                                                                                    |
-| nowplaying  | np, now          | `!nowplaying`                            | Shows information about the current track.                                                                    |
-| queue       | q           | `!queue [page number]`                   | Shows the tracks that are in the queue.                                                                       |
-| clear       | cls         | `!clear`                                 | Empties the playback queue.                                                                                   |
-| move        | mv          | `!move <position 1> <position 2>`        | Modifies the position of a track in the queue.                                                                |
-| remove      | rm          | `!remove <position \| "all">`            | Removes a track from the play queue.                                                                          |
-| replay      | rp          | `!replay`                                | Replays the current track from the beginning.                                                                 |
-| resume      | rs          | `!resume`                                | Resumes the reproduction queue.                                                                 |
-| loop        | l           | `!loop`                                  | Loops the current track.                                                                                      |
-| loopqueue   | lq          | `!loopqueue`                             | Loops the playback queue.                                                                                     |
-| shuffle     | sh          | `!shuffle`                               | Activates shuffle mode in the play queue.                                                                     |
-| seek        | sk          | `!seek <HH:MM:SS>`                       | Changes the time of the song to a specific timestamp.                                                         |
-| forward     | fw          | `!forward <HH:MM:SS>`                    | Advances the moment of a song by a specified amount of time.                                                  |
-| rewind      | rw          | `!rewind <HH:MM:SS>`                     | Moves back the moment of a song by a certain amount of time.                                                  |
+| **Command** | **Description**                                                                                               |
+|-------------|---------------------------------------------------------------------------------------------------------------|
+| join        | Connects the bot to your voice channel.                                                                       |
+| leave       | Causes the bot to leave your voice channel.                                                                   |
+| play        | Searchs for a song or playlist by name or YouTube URL, or if you don't provide parameters, resumes the queue. |
+| playskip    | Searchs for a song or playlist by name or YouTube URL, and skips the actual track.                            |
+| sound       | Plays a .mp3 file from the `media/audios` folder, or shows a list of them.                                    |
+| skip        | Skips the current track, or a specified amount.                                                               |
+| pause       | Pauses the playback queue.                                                                                    |
+| nowplaying  | Shows information about the current track.                                                                    |
+| queue       | Shows the tracks that are in the queue.                                                                       |
+| clear       | Empties the playback queue.                                                                                   |
+| move        | Modifies the position of a track in the queue.                                                                |
+| remove      | Removes a track from the play queue.                                                                          |
+| replay      | Replays the current track from the beginning.                                                                 |
+| resume      | Resumes the reproduction queue.                                                                               |
+| loop        | Loops the current track.                                                                                      |
+| loopqueue   | Loops the playback queue.                                                                                     |
+| shuffle     | Activates shuffle mode in the play queue.                                                                     |
+| seek        | Changes the time of the song to a specific timestamp.                                                         |
+| forward     | Advances the moment of a song by a specified amount of time.                                                  |
+| rewind      | Moves back the moment of a song by a certain amount of time.                                                  |
 
 ### Tools
-| **Command** | **Aliases**   | **Syntax**                                                                      | **Description**                                                                                                    |
-|-------------|---------------|---------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| invitation  | perminvite, invite | `!invitation` | Generates or retrieves a permanent invite link in the rules channel, or in the first text channel that allows it. |
-| poll        |               | `!poll ["new" \| "end"] [id]`                                                       | Starts an interactive wizard to create a poll, or ends an ongoing one.                                             |
-| purge       | clean         | `!purge <quantity> [#channel \| id]`                                            | Deletes a certain number of messages in a channel (as long as they are less than 14 days old).                    |
-| send        |               | `!send <"embed" \| "normal"> <message>`                                         | The bot will send a message to the current text channel, with or without embedded formatting.                      |
-| edit        |               | `!edit <#channel \| id> <message ID> <new content>`                                 | Edits a message previously sent by the bot.                                                                        |
-| dm          | direct        | `!dm <@member \| id> <"author" \| "anonymous"> <"embed" \| "normal"> <message>` | The bot will send a message to the member, anonymously or with the referenced author, with embedded format or not. |
-| serverinfo  | server, guildinfo, guild        | `!serverinfo`                                                                   | Shows information about the guild.                                                                                 |
-| userinfo    | user, memberinfo, member          | `!userinfo [@member \| id]`                                                     | Shows information about you or any other member.                                                                   |
-| roleinfo    | role          | `!roleinfo <@role \| role name \| id>`                                          | Shows information about a role.                                                                                    |
-| run         | execute, exec | `!run <script> [parameter/s]`                                                   | Runs one of the pre-programmed scripts (see the ["Preprogrammed scripts"](https://github.com/EasyXploit/HelpBot/wiki/preprogrammed-scripts) section).                             |
+| **Command** | **Description**                                                                                                    |
+|-------------|--------------------------------------------------------------------------------------------------------------------|
+| invitation  | Generates or retrieves a permanent invite link in the rules channel, or in the first text channel that allows it. |
+| poll        | Starts an interactive wizard to create a poll, or ends an ongoing one.                                             |
+| purge       | Deletes a certain number of messages in a channel (as long as they are less than 14 days old).                    |
+| send        | The bot will send a message to the current text channel, with or without embedded formatting.                      |
+| edit        | Edits a message previously sent by the bot.                                                                        |
+| dm          | The bot will send a message to the member, anonymously or with the referenced author, with embedded format or not. |
+| serverinfo  | Shows information about the guild.                                                                                 |
+| userinfo    | Shows information about you or any other member.                                                                   |
+| roleinfo    | Shows information about a role.                                                                                    |
+| run         | Runs one of the pre-programmed scripts (see the ["Preprogrammed scripts"](https://github.com/EasyXploit/HelpBot/wiki/preprogrammed-scripts) section).                             |
