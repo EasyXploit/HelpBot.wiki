@@ -123,7 +123,6 @@ Keys common to all commands of all types.
 |-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | enabled                 | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)                                                                                                 | `true` or `false`      | Defines whether the command is enabled (`true`) or fully disabled (`false`).                                                                                                                                                                                                                            |
 
-### Properties: chatCommands, messageCommand & userCommands
 Specific keys of some commands.
 | **Command/s** | **Key**                            | **Data type**                                                                                                                                                                                       | **Default value/s** | **Description** |
 |-------------|------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|-----------------|
@@ -138,7 +137,7 @@ Specific keys of some commands.
 | warn     | minimumTimeFrequency | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | `15000`                | It is the minimum time that has to pass before being able to warn the same member (in `milliseconds`).                |
 | warn     | unlimitedFrequency | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`                | It is the list of roles that do not have to respect the minimum time between warns.                |
 
-### Propertiy: ignored
+### Property: ignored
 If you are going to use the same Discord account that uses this bot in conjunction with one or more bots, you may need to prevent this bot from modifying the commands of the rest, so by means of this configuration you can indicate the names of the commands to ignore.
 
 ## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
