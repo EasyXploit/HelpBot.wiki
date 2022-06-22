@@ -3,12 +3,12 @@ The bot has been designed to work in multiple languages, displaying the dialogs 
 
 ## Supported languages
 To set the bot's language to something other than English (by default), you must modify the `language` key in the configuration file [main.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#mainjson) and place in that field any of the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes from the list shown below:
-| Language | Code    | Author                                            | Coverage  |
+| Language | Code    | Author/s                                          | Coverage  |
 |----------|---------|---------------------------------------------------|-----------|
 | English  | `en-US` | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
 | Spanish  | `es-ES` | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
 | Italian  | `it`    | [GBruteforce](https://github.com/GBruteforce)     | `Working` |
-| Romanian | `ro`    | [PichilBerpich](https://github.com/PichilBerpich) | `Working` |
+| Romanian | `ro`    | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `Working` |
 
 ## Additional languages
 You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (following the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes [supported by Discord](https://discord.com/developers/docs/reference#locales)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
