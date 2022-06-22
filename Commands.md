@@ -36,7 +36,7 @@ These are the commands that **HelpBot** has, and whose permissions and operation
 | leave       | Causes the bot to leave your voice channel.                                                                   | `Chat`   |
 | play        | Searchs for a song or playlist by name or YouTube URL, or if you don't provide parameters, resumes the queue. | `Chat`   |
 | playskip    | Searchs for a song or playlist by name or YouTube URL, and skips the actual track.                            | `Chat`   |
-| sound       | Plays a .mp3 file from the `media/audios` folder, or shows a list of them.                                    | `Chat`   |
+| sound       | Plays a local audio file, uploads or deletes one, or shows a list of them.                                    | `Chat`   |
 | skip        | Skips the current track, or a specified amount.                                                               | `Chat`   |
 | pause       | Pauses the playback queue.                                                                                    | `Chat`   |
 | nowplaying  | Shows information about the current track.                                                                    | `Chat`   |
