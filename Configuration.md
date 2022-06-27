@@ -151,27 +151,28 @@ If you are going to use the same Discord account that uses this bot in conjuncti
 | userCommands   | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | The user context menu commands that will be ignored.    |
 
 ## [logging.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/logging.json)
-.
+Through this file you can individually choose which events will trigger messages in the logging channel.
+> Can be set to `true` (to enable it) or false `false` (to disable it).
 
-* `warnedMember`: .
-* `warnRemoved`: .
-* `mutedMember`: .
-* `unmutedMember`: .
-* `kickedMember`: .
-* `kickedBot`: .
-* `bannedMember`: .
-* `unbannedMember`: .
-* `sentDM`: .
-* `pollStarted`: .
-* `pollEnded`: .
-* `purgedChannel`: .
-* `slowmodeChanged`: .
-* `soundUploaded`: .
-* `soundDeleted`: .
-* `experienceModified`: .
-* `memberJoined`: .
-* `botJoined`: .
-* `memberLeaved`: .
+* `warnedMember`: Generated when a member is warned.
+* `warnRemoved`: Generated when a warn from a member is removed.
+* `mutedMember`: Generated when a member is muted.
+* `unmutedMember`: Generated when a member is unmutted.
+* `kickedMember`: Generated when a member is kicked.
+* `kickedBot`: Generated when a bot is kicked.
+* `bannedMember`: Generated when a member is banned.
+* `unbannedMember`: Generated when a member is unbanned.
+* `sentDM`: Generated when sending a DM to a member.
+* `pollStarted`: Generated when a poll is started.
+* `pollEnded`: Generated at the end of a poll.
+* `purgedChannel`: Generated when purging messages from a channel.
+* `slowmodeChanged`: Generated when changing the slow mode of a channel.
+* `soundUploaded`: Generated when uploading audio to local storage.
+* `soundDeleted`: Generated when deleting audio from local storage.
+* `experienceModified`: Generated when a member's experience points are modified.
+* `memberJoined`: Generated when a member joins the [guild](https://discord.com/developers/docs/resources/guild).
+* `botJoined`: Generated when joining a bot to the [guild](https://discord.com/developers/docs/resources/guild).
+* `memberLeaved`: Generated when a member leaves the [guild](https://discord.com/developers/docs/resources/guild).
 
 ## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
 This settings defines the behavior of the bot regarding the experience point (xp) bonus system based on members activity in text and voice channels.
