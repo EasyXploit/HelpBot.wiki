@@ -150,6 +150,29 @@ If you are going to use the same Discord account that uses this bot in conjuncti
 | messageCommand | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | The message context menu commands that will be ignored. |
 | userCommands   | [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) <[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)> | `[]`              | The user context menu commands that will be ignored.    |
 
+## [logging.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/logging.json)
+.
+
+* `warnedMember`: .
+* `warnRemoved`: .
+* `mutedMember`: .
+* `unmutedMember`: .
+* `kickedMember`: .
+* `kickedBot`: .
+* `bannedMember`: .
+* `unbannedMember`: .
+* `sentDM`: .
+* `pollStarted`: .
+* `pollEnded`: .
+* `purgedChannel`: .
+* `slowmodeChanged`: .
+* `soundUploaded`: .
+* `soundDeleted`: .
+* `experienceModified`: .
+* `memberJoined`: .
+* `botJoined`: .
+* `memberLeaved`: .
+
 ## [xp.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/xp.json)
 This settings defines the behavior of the bot regarding the experience point (xp) bonus system based on members activity in text and voice channels.
 | **Key**        | **Data type**                                                                                                                                                                                       | **Default value** | **Description**                                                                                                               |
