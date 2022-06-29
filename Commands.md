@@ -19,6 +19,7 @@ These are the commands that **HelpBot** has, and whose permissions and operation
 |------------------------|----------------------------------------------------------------------|-----------|
 | warn                   | Adds a warning to the member.                                        | `Chat`    |
 | Remove and warn        | Deletes a message and adds a warning to its author.                  | `Message` |
+| Warn                   | Adds a warning to the selected member.                               | `User`    |
 | rmwarn                 | To remove a warning (or all) to a member.                            | `Chat`    |
 | infractions            | It shows a list with the warns of a member and their respective IDs. | `Chat`    |
 | slowmode               | Activates slow mode on a text channel.                               | `Chat`    |
