@@ -47,8 +47,7 @@ These are the commands that **HelpBot** has, and whose permissions and operation
 | remove      | Removes a track from the play queue.                                                                          | `Chat`   |
 | replay      | Replays the current track from the beginning.                                                                 | `Chat`   |
 | resume      | Resumes the reproduction queue.                                                                               | `Chat`   |
-| loop        | Loops the current track.                                                                                      | `Chat`   |
-| loopqueue   | Loops the playback queue.                                                                                     | `Chat`   |
+| loop        | Loops the current track or the entire queue.                                                                  | `Chat`   |
 | shuffle     | Activates shuffle mode in the play queue.                                                                     | `Chat`   |
 | seek        | Changes the time of the song to a specific timestamp.                                                         | `Chat`   |
 | forward     | Advances the moment of a song by a specified amount of time.                                                  | `Chat`   |
