@@ -39,6 +39,7 @@ These are the commands that **HelpBot** has, and whose permissions and operation
 | playskip    | Searchs for a song or playlist by name or YouTube URL, and skips the actual track.                            | `Chat`   |
 | sound       | Plays a local audio file, uploads or deletes one, or shows a list of them.                                    | `Chat`   |
 | skip        | Skips the current track, or a specified amount.                                                               | `Chat`   |
+| skipall     | Skips all the tracks of the queue.                                                                            | `Chat`   |
 | pause       | Pauses the playback queue.                                                                                    | `Chat`   |
 | nowplaying  | Shows information about the current track.                                                                    | `Chat`   |
 | queue       | Shows the tracks that are in the queue.                                                                       | `Chat`   |
