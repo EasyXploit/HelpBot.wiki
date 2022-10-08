@@ -23,7 +23,6 @@ These are the commands that **HelpBot** has, and whose permissions and operation
 | rmwarn                 | To remove a warning (or all) to a member.                            | `Chat`    |
 | infractions            | It shows a list with the warns of a member and their respective IDs. | `Chat`    |
 | slowmode               | Activates slow mode on a text channel.                               | `Chat`    |
-| tempmute               | Temporarily mutes a member from text and voice channels.             | `Chat`    |
 | mute                   | Mutes a member from text and voice channels.                         | `Chat`    |
 | unmute                 | Unsilences a member.                                                 | `Chat`    |
 | kick                   | Kicks a member.                                                      | `Chat`    |
