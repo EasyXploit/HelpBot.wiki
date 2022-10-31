@@ -73,6 +73,7 @@ This file controls the operation of each of the autonomous moderation filters to
 | minimumLength | uppercase                              | `50`              | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The minimum size (in `characters`) that a message must have to be filtered. |
 | percentage | uppercase                              | `75`              | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The percentage of capital letters (with respect to the rest of the text) that the message must have to activate the filter. |
 | quantity      | massEmojis, massMentions, massSpoilers | `20`, `5`, `10`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The limit of emojis, mentions and spoilers that a message can have.       |
+| maxRepetitions      | repeatedText | `5`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Maximum number of repetitions allowed of the same block of text in a message.       |
 
 ## [automodRules.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/automodRules.json)
 In this file, the different sanctions that are applied to members who are sanctioned a certain number of times in a certain period of time, are placed in descending order of verification.
