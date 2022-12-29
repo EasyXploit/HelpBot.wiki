@@ -171,6 +171,7 @@ Through this file you can individually choose which events will trigger messages
 * `memberJoined`: Generated when a member joins the [guild](https://discord.com/developers/docs/resources/guild).
 * `botJoined`: Generated when joining a bot to the [guild](https://discord.com/developers/docs/resources/guild).
 * `memberLeaved`: Generated when a member leaves the [guild](https://discord.com/developers/docs/resources/guild).
+* `voiceMoves`: Generated when a member joins, leaves or changes it's voice channel.
 
 ## [leveling.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/leveling.json)
 This settings defines the behavior of the bot regarding the experience point (xp) bonus system based on members activity in text and voice channels.
