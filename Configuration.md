@@ -50,6 +50,7 @@ This file controls the operation of each of the autonomous moderation filters to
 ### Filters:
 | **Filter**   | **Description**                                                                                                                                                                                          |
 |--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| flood   | Prevents flooding of text channels with bursts of messages sent in short periods of time. |
 | swearWords   | It is responsible for filtering the messages that contain at least one of the words included in the [bannedWords.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#bannedwordsjson) file. |
 | invites      | Filters messages that contain invite links to other Discord servers.                                                                                                                                     |
 | uppercase    | Filters those messages whose use of capital letters exceeds the percentage and the minimum values configured.                                                                                            |
@@ -76,6 +77,7 @@ This file controls the operation of each of the autonomous moderation filters to
 | percentage | uppercase                              | `75`              | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The percentage of capital letters (with respect to the rest of the text) that the message must have to activate the filter. |
 | quantity      | massEmojis, massMentions, massSpoilers | `20`, `5`, `10`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | The limit of emojis, mentions and spoilers that a message can have.       |
 | maxRepetitions      | repeatedText | `5`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Maximum number of repetitions allowed of the same block of text in a message.       |
+| triggerLimit      | flood | `5`   | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Minimum number of message history from which the filter takes action.       |
 
 ## [automodRules.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/automodRules.json)
 In this file, the different sanctions that are applied to members who are sanctioned a certain number of times in a certain period of time, are placed in descending order of verification.
