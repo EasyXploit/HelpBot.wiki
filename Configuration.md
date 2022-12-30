@@ -51,6 +51,7 @@ This file controls the operation of each of the autonomous moderation filters to
 | **Filter**   | **Description**                                                                                                                                                                                          |
 |--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | flood   | Prevents flooding of text channels with bursts of messages sent in short periods of time. |
+| crossPost   | Prevents repeated text between several text channels. |
 | swearWords   | It is responsible for filtering the messages that contain at least one of the words included in the [bannedWords.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#bannedwordsjson) file. |
 | invites      | Filters messages that contain invite links to other Discord servers.                                                                                                                                     |
 | uppercase    | Filters those messages whose use of capital letters exceeds the percentage and the minimum values configured.                                                                                            |
