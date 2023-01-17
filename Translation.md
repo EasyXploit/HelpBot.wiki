@@ -7,6 +7,7 @@ To set the bot's language to something other than English (by default), you must
 |----------|---------|---------------------------------------------------|-----------|
 | English  | `en-US` | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
 | Spanish  | `es-ES` | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
+| Chinese  | `zh-CN` | [HardXploit](https://github.com/HardXploitDev)    | `Working` |
 | Italian  | `it`    | [GBruteforce](https://github.com/GBruteforce)     | `Working` |
 | Romanian | `ro`    | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `Working` |
 
