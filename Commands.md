@@ -29,30 +29,6 @@ These are the commands that **HelpBot** has, and whose permissions and operation
 | ban                    | Bans a member.                                                       | `Chat`    |
 | unban                  | Unbans a member.                                                     | `Chat`    |
 
-### Music
-| **Command** | **Description**                                                                                               | **Type** |
-|-------------|---------------------------------------------------------------------------------------------------------------|----------|
-| join        | Connects the bot to your voice channel.                                                                       | `Chat`   |
-| leave       | Causes the bot to leave your voice channel.                                                                   | `Chat`   |
-| play        | Searchs for a song or playlist by name or YouTube URL, or if you don't provide parameters, resumes the queue. | `Chat`   |
-| playskip    | Searchs for a song or playlist by name or YouTube URL, and skips the actual track.                            | `Chat`   |
-| sound       | Plays a local audio file, uploads or deletes one, or shows a list of them.                                    | `Chat`   |
-| skip        | Skips the current track, or a specified amount.                                                               | `Chat`   |
-| skipall     | Skips all the tracks of the queue.                                                                            | `Chat`   |
-| pause       | Pauses the playback queue.                                                                                    | `Chat`   |
-| nowplaying  | Shows information about the current track.                                                                    | `Chat`   |
-| queue       | Shows the tracks that are in the queue.                                                                       | `Chat`   |
-| clear       | Empties the playback queue.                                                                                   | `Chat`   |
-| move        | Modifies the position of a track in the queue.                                                                | `Chat`   |
-| remove      | Removes a track from the play queue.                                                                          | `Chat`   |
-| replay      | Replays the current track from the beginning.                                                                 | `Chat`   |
-| resume      | Resumes the reproduction queue.                                                                               | `Chat`   |
-| loop        | Loops the current track or the entire queue.                                                                  | `Chat`   |
-| shuffle     | Activates shuffle mode in the play queue.                                                                     | `Chat`   |
-| seek        | Changes the time of the song to a specific timestamp.                                                         | `Chat`   |
-| forward     | Advances the moment of a song by a specified amount of time.                                                  | `Chat`   |
-| rewind      | Moves back the moment of a song by a certain amount of time.                                                  | `Chat`   |
-
 ### Tools
 | **Command** | **Description**                                                                                                    | **Type** |
 |-------------|--------------------------------------------------------------------------------------------------------------------|----------|
