@@ -5,7 +5,6 @@ For this same reason, we have designed this guide in the best possible way so th
 
 ## 🖥 Prerequisites
 Since this bot is designed to work in a single [guild](https://discord.com/developers/docs/resources/guild) exclusively, the hardware requirements are quite low compared to other bots, although that will ultimately depend on how active your community is and how intensive the bot is used at the same time.<br /><br />
-The function that demands the most hardware resources is undoubtedly the playback of audio tracks, whether local or from `YouTube`, therefore the system requirements described below are adjusted to provide this function.
 
 ### System requierements
 During the life cycle of this project, the bot has been hosted on an [AWS EC2](https://aws.amazon.com/ec2/?nc1=h_ls) instance of type [t2.micro](https://aws.amazon.com/ec2/instance-types/?nc1=h_ls) with an image of [Ubuntu](https://ubuntu.com/) `v20.04.4`, therefore the minimum system requirements are:
@@ -24,25 +23,6 @@ To install `Node.js`, you can follow this tutorials:
 * [Installing Node.js (Windows, Linux & macOS)](https://discordjs.guide/preparations/#installing-node-js) (unofficial).
 * [How To Install Node.js on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04) (unofficial).
 * [How To Install Node.js on Windows 10/11](https://www.lifewire.com/how-to-install-node-js-on-windows-4777480) (unofficial).
-
-### FFMPEG installation
-For some types of local and remote audio track encoding, the bot makes use of the `FFMPEG` library, which must be installed on the system (not a bot dependency) and added as an environment variable.<br /><br />
-You can download `FFMPEG` from here:
-* [Download FFMPEG](https://www.ffmpeg.org/download.html).
-
-To install `FFMPEG`, you can follow this (unnoficial) tutorials:
-* [How to Install FFmpeg on Ubuntu 20.04](https://linuxize.com/post/how-to-install-ffmpeg-on-ubuntu-20-04/).
-* [How to Install FFmpeg on Windows 10/11](https://www.thewindowsclub.com/how-to-install-ffmpeg-on-windows-10).
-
-### Python installation (only for Windows)
-In the case of carrying out the process in Windows, it will be necessary to have the Python software installed on the computer, which does not come by default in the operating system and is necessary for audio decoding and encoding.<br /><br />
-You can download `Python` from here:
-* [Download Python](https://www.python.org/downloads/).
-
-### Visual Studio installation (only for Windows)
-Audio encoding and decoding also requires the "__**[Desktop development with C++](https://devblogs.microsoft.com/cppblog/windows-desktop-development-with-c-in-visual-studio/)**__" workload, which you'll need to get with the Visual Studio installer, and which you will have to select in the "workloads" tab, in the category of "Desktop & Mobile" to later install it.<br /><br />
-You can download the `Visual Studio Installer` from here:
-* [Download the Visual Studio Installer](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019#step-2---download-visual-studio).
 
 ## 💾 Clonning the repository
 In order to run the bot, you will have to download it to the same computer where you had previously installed `Node.js` and `FFMPEG`, so to do this you will have to clone a copy of the code from the repository using `git-clone` or direct download.<br /><br />
