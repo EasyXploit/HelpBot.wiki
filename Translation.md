@@ -9,8 +9,8 @@ To set the bot's language to something other than English (by default), you must
 | Spanish  | `es-ES` | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
 | Chinese  | `zh-CN` | [HardXploit](https://github.com/HardXploitDev)    | `2%` |
 | French| `fr`    | Anonymous | `0%` |
-| Italian  | `it`    | [GBruteforce](https://github.com/GBruteforce)     | `50%` |
-| Romanian | `ro`    | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `78%` |
+| Italian  | `it`    | [GBruteforce](https://github.com/GBruteforce)     | `53%` |
+| Romanian | `ro`    | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `82%` |
 ## Additional languages
 You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (following the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes [supported by Discord](https://discord.com/developers/docs/reference#locales)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
 
