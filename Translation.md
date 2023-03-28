@@ -2,7 +2,7 @@ The bot has been designed to work in multiple languages, displaying the dialogs 
 
 
 ## Supported languages
-To set the bot's language to something other than English (by default), you must modify the `language` key in the configuration file [main.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#mainjson) and place in that field any of the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes from the list shown below:
+To set the bot's language to something other than English (by default), you must modify the `locale` key in the configuration file [main.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#mainjson) and place in that field any of the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes from the list shown below:
 | Language | Code    | Author/s                                          | Coverage  |
 |----------|---------|---------------------------------------------------|-----------|
 | English  | `en-US` | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
