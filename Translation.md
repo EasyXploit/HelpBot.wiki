@@ -1,16 +1,23 @@
 The bot has been designed to work in multiple languages, displaying the dialogs (both console and user interactions) in one of the languages available in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales) and configured in the file [/configs/main.json](https://github.com/EasyXploit/HelpBot/blob/master/configs/main.json).
 
+To set the bot's language to something other than English (by default), you must modify the `locale` key in the configuration file [main.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#mainjson) and place in that field any of the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes from the lists shown below:
 
-## Supported languages
-To set the bot's language to something other than English (by default), you must modify the `locale` key in the configuration file [main.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#mainjson) and place in that field any of the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes from the list shown below:
-| Language | Code    | Author/s                                          | Coverage  |
+## Native supported languages
+These are the languages that are directly supported by the developer, and that cover 100% of the words in all versions of the bot:
+| Language | ISO code |
+|----------|---------|
+| English  | `en-US` |
+| Spanish  | `es-ES` |
+
+## Community supported languages
+These are the languages whose support depends on volunteers who are in charge of translating in their spare time, so they are not always fully available and the pace of translation generally does not follow the release of the versions (untranslated strings are complete in English):
+| Language | ISO code    | Author/s                                          | Coverage  |
 |----------|---------|---------------------------------------------------|-----------|
-| English  | `en-US` | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
-| Spanish  | `es-ES` | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
-| Chinese  | `zh-CN` | [HardXploit](https://github.com/HardXploitDev)    | `2%` |
-| French| `fr`    | Anonymous | `0%` |
-| Italian  | `it`    | [GBruteforce](https://github.com/GBruteforce)     | `53%` |
+| Chinese  | `zh-CN` | [HardXploit](https://github.com/HardXploitDev)    | `2%`      |
+| French   | `fr`    | Anonymous                                         | `0%`      |
+| Italian  | `it`    | [GBruteforce](https://github.com/GBruteforce)     | `53%`     |
 | Romanian | `ro`    | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `82%` |
+
 ## Additional languages
 You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (following the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes [supported by Discord](https://discord.com/developers/docs/reference#locales)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
 
