@@ -1,1 +1,1 @@
-💡 In case you have any questions about how to use the bot, or anything else related to this repository, you can make use of the"[support Discord Server](https://discord.gg/6U7rsnD2zu)", and we will try to resolve your concerns as soon as possible.
+💡 In case you have any questions about how to use the bot, or anything else related to this repository, you can make use of the [support Discord Server](https://discord.gg/6U7rsnD2zu).
