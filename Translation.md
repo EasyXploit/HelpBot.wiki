@@ -7,9 +7,9 @@ The default language is English (`en-US`), and it is the only one with 100% guar
 | Language | ISO code | Type       | Author/s                                          | Coverage  |
 |----------|----------|------------|---------------------------------------------------|-----------|
 | English  | `en-US`  | Native     | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
-| Chinese  | `zh-CN`  | Community  | [HardXploit](https://github.com/HardXploitDev)    | `2%`      |
+| Chinese  | `zh-CN`  | Community  | [HardXploit](https://github.com/HardXploitDev)    | `3%`      |
 | Italian  | `it`     | Community  | [GBruteforce](https://github.com/GBruteforce)     | `53%`     |
-| Romanian | `ro`     | Community  | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `82%` |
+| Romanian | `ro`     | Community  | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `100%` |
 | Spanish  | `es-ES`  | Community  | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
 
 ## Additional languages
