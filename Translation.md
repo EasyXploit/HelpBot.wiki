@@ -14,7 +14,6 @@ These are the languages whose support depends on volunteers who are in charge of
 | Language | ISO code    | Author/s                                          | Coverage  |
 |----------|---------|---------------------------------------------------|-----------|
 | Chinese  | `zh-CN` | [HardXploit](https://github.com/HardXploitDev)    | `2%`      |
-| French   | `fr`    | Anonymous                                         | `0%`      |
 | Italian  | `it`    | [GBruteforce](https://github.com/GBruteforce)     | `53%`     |
 | Romanian | `ro`    | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `82%` |
 
