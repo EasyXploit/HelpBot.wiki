@@ -3,7 +3,10 @@ The bot has been designed to work in multiple languages, displaying the dialogs 
 To set the bot's language to something other than English (by default), you must modify the `locale` key in the configuration file [main.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#mainjson) and place in that field any of the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes from the lists shown below:
 
 ## Supported languages
-The default language is English (`en-US`), and it is the only one with 100% guaranteed coverage. The support of the other languages depends on volunteers who are in charge of translating in their spare time, so they are not always fully available and the pace of translation generally does not follow the release of the versions (untranslated strings are complete in English):
+The default language is English (`en-US`), and it is the only one with 100% guaranteed coverage. The support of the other languages depends on volunteers who are in charge of translating in their spare time, so they are not always fully available and the pace of translation generally does not follow the release of the versions (untranslated strings are complete in English).
+
+Want to help translate the bot? [Submit a request to join the translation team](https://poeditor.com/join/project/emirhxA4pG).
+
 | Language | ISO code | Type       | Author/s                                          | Coverage  |
 |----------|----------|------------|---------------------------------------------------|-----------|
 | English  | `en-US`  | Native     | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
