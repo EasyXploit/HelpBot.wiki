@@ -9,11 +9,11 @@ Want to help translate the bot? [Submit a request to join the translation team](
 
 | Language | ISO code | Type       | Author/s                                          | Coverage  |
 |----------|----------|------------|---------------------------------------------------|-----------|
-| English  | `en-US`  | Native     | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
+| English  | `en-US`  | Official   | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
 | Chinese  | `zh-CN`  | Community  | [HardXploit](https://github.com/HardXploitDev)    | `3%`      |
 | Italian  | `it`     | Community  | [GBruteforce](https://github.com/GBruteforce)     | `53%`     |
 | Romanian | `ro`     | Community  | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `100%` |
-| Spanish  | `es-ES`  | Community  | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
+| Spanish  | `es-ES`  | Official   | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
 
 ## Additional languages
 You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (following the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes [supported by Discord](https://discord.com/developers/docs/reference#locales)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
