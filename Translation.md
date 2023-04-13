@@ -5,8 +5,6 @@ To set the bot's language to something other than English (by default), you must
 ## Supported languages
 The default language is English (`en-US`), and it is the only one with 100% guaranteed coverage. The support of the other languages depends on volunteers who are in charge of translating in their spare time, so they are not always fully available and the pace of translation generally does not follow the release of the versions (untranslated strings are complete in English).
 
-Want to help translate the bot? [Submit a request to join the translation team](https://poeditor.com/join/project/emirhxA4pG).
-
 | Language | ISO code | Type       | Author/s                                          | Coverage  |
 |----------|----------|------------|---------------------------------------------------|-----------|
 | English  | `en-US`  | Official   | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
@@ -14,6 +12,9 @@ Want to help translate the bot? [Submit a request to join the translation team](
 | Italian  | `it`     | Community  | [GBruteforce](https://github.com/GBruteforce)     | `53%`     |
 | Romanian | `ro`     | Community  | [PichilBerpich](https://github.com/PichilBerpich)<br />[6dr16n6](https://github.com/6dr16n6) | `100%` |
 | Spanish  | `es-ES`  | Official   | [EasyXploit](https://github.com/EasyXploit)       | `100%`    |
+
+* Want to help translate the bot? [Submit a request to join the translation team](https://poeditor.com/join/project/emirhxA4pG).
+* Have you detected any abuse in the translations? [Open an issue and tell us what you found](https://github.com/EasyXploit/HelpBot/issues/new/choose).
 
 ## Custom languages
 You can create your own translations into the languages you want by creating a copy of one of the language files contained in the directory [/resources/locales](https://github.com/EasyXploit/HelpBot/tree/master/resources/locales), changing its name to another (following the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes [supported by Discord](https://discord.com/developers/docs/reference#locales)), respecting the `.json` extension of the file, saving it in the same directory as the rest of the languages and modifying **ONLY** the values of the keys according to the [JSON specification](https://www.json.org/json-en.html).
