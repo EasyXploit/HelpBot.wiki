@@ -25,7 +25,7 @@ To install `Node.js`, you can follow this tutorials:
 * [How To Install Node.js on Windows 10/11](https://www.lifewire.com/how-to-install-node-js-on-windows-4777480) (unofficial).
 
 ## 💾 Clonning the repository
-In order to run the bot, you will have to download it to the same computer where you had previously installed `Node.js` and `FFMPEG`, so to do this you will have to clone a copy of the code from the repository using `git-clone` or direct download.<br /><br />
+In order to run the bot, you will have to download it to the same computer where you had previously installed `Node.js`, so to do this you will have to clone a copy of the code from the repository using `git-clone` or direct download.<br /><br />
 
 Instructions for cloning the `master` branch:
 * If you have [Git](https://git-scm.com/) installed, you can do `git-clone` from [https://github.com/EasyXploit/HelpBot.git](https://github.com/EasyXploit/HelpBot.git).<br />
