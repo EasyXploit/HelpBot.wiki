@@ -1,4 +1,4 @@
-This section describes the bot's ability to run preprogrammed scripts, which are located in the [commands/tools/run.js](https://github.com/EasyXploit/HelpBot/blob/master/commands/tools/run.js) file.<br />
+This section describes the bot's ability to run preprogrammed scripts, which are located in the [handlers/commands/chatCommands/run/run.js](https://github.com/EasyXploit/HelpBot/blob/master/handlers/commands/chatCommands/run/run.js) file.<br />
 Below are the scripts that are integrated by default in the bot, but it is also possible to [add new scripts](https://github.com/EasyXploit/HelpBot/wiki/Preprogrammed-scripts#add-new-scripts).
 
 ## Integrated scripts
