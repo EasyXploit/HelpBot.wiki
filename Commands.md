@@ -28,6 +28,9 @@ These are the commands that **HelpBot** has, and whose permissions and operation
 | kick                   | Kicks a member.                                                      | `Chat`    |
 | ban                    | Bans a member.                                                       | `Chat`    |
 | unban                  | Unbans a member.                                                     | `Chat`    |
+| report                 | Reports something to the moderation team.                            | `Chat`    |
+| Report message         | Reports a message to the moderation team.                            | `Message` |
+| Report member          | Reports the selected member to the moderation team.                  | `User`    |
 
 ### Tools
 | **Command** | **Description**                                                                                                    | **Type** |
