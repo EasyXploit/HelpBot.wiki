@@ -118,9 +118,9 @@ In this file the colors of the [embed](https://discord.com/developers/docs/resou
 
 * `primary`: It is the general color of the bot, used in most cases.
 * `error`: Used to display the __highest__ severity errors.
-* `error2`: Used to display errors of __minor__ severity.
+* `secondaryError`: Used to display errors of __minor__ severity.
 * `correct`: Used to display correct operations of __most__ importance.
-* `correct2`: Used to display correct operations of __minor__ importance.
+* `secondaryCorrect`: Used to display correct operations of __minor__ importance.
 * `warning`: Used to display important warnings.
 * `information`: It is used for informative messages.
 * `logging`: Is the one used for logging messages.
