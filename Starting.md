@@ -3,6 +3,8 @@
 Although the bot has been designed to be as simple as possible for the end user (within the limitations of its own design philosophy), it is possible that if you have never worked with [Node.js](https://nodejs.org/en/) or [Discord bots](https://discord.com/developers/docs/intro) before, you may feel lost when you start using it.<br /><br />
 For this same reason, we have designed this guide in the best possible way so that everyone can take advantage of this repository, and remember that if you have any questions about the installation process, you can use the "[Discussions](https://github.com/EasyXploit/HelpBot/discussions)" tab.
 
+> 🐳 If you prefer to use [Docker](https://www.docker.com/), you don't need to install `Node.js`, clone the repository or download the dependencies: just create the account for the bot, join it to your guild and follow the [Launching the bot with Docker](#-launching-the-bot-with-docker) section.
+
 ## 🖥 Prerequisites
 Since this bot is designed to work in a single [guild](https://discord.com/developers/docs/resources/guild) exclusively, the hardware requirements are quite low compared to other bots, although that will ultimately depend on how active your community is and how intensive the bot is used at the same time.<br /><br />
 
@@ -66,6 +68,19 @@ The bot makes use of a series of [Privileged Gateway Intents](https://discord.co
 In order to interact with the bot, you will need to add it to ONE AND ONLY ONE [guild](https://discord.com/developers/docs/resources/guild) (server).<br/>
 To do this, you will have to go, within the [Discord developer portal](https://discord.com/developers/applications), to the `OAuth2 > URL Generator` section, select the `bot` option in the `Scopes` box, and in the `Bot Permissions` box that will appear, click the `Administrator` checkbox.<br /><br />
 Once you have done the above, in the final field called `Generated URL` the URL to invite the bot will appear, which will be the one you have to open in a new tab of your browser in order to authorize the bot access to the [guild](https://discord.com/developers/docs/resources/guild) you want.
+
+## 🐳 Launching the bot with Docker
+Instead of installing `Node.js` and cloning the repository, you can run the bot with [Docker](https://www.docker.com/), using the image published in the GitHub Container Registry (`ghcr.io/easyxploit/helpbot:latest`, for `amd64` and `arm64` processors). The bot is deployed together with a [Watchtower](https://github.com/nicholas-fedor/watchtower) instance that updates it automatically every time a new version is published.
+
+1. Create a folder for the bot, and download the [docker-compose.yml](https://raw.githubusercontent.com/EasyXploit/HelpBot/master/docker-compose.yml) file into it.
+2. Run `docker compose up -d` from that folder. On the first start, the bot creates the `configs` and `storage` folders with the default files, but it will not be able to connect to Discord yet, as it does not have a token.
+3. Paste the token into the `configs/token.json` file, as explained in [Storing the token](#storing-the-token), and restart the bot with `docker restart HelpBot`.
+
+Good to know:
+* The `configs` folder contains the configuration files described in the [Configuration](https://github.com/EasyXploit/HelpBot/wiki/Configuration) article, and the `storage` folder contains the bot databases. Both are kept when the bot is updated.
+* After changing any configuration file, restart the bot with `docker restart HelpBot`.
+* To see the bot console, run `docker logs -f HelpBot`.
+* To disable the automatic updates, remove the `watchtower` service from the `docker-compose.yml` file and run `docker compose up -d --remove-orphans`.
 
 ## 🚀 Launching the bot
 Congratulations!! You are now ready to perform the first start of the bot.<br />
