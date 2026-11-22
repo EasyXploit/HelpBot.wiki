@@ -69,6 +69,8 @@ In order to interact with the bot, you will need to add it to ONE AND ONLY ONE [
 To do this, you will have to go, within the [Discord developer portal](https://discord.com/developers/applications), to the `OAuth2 > URL Generator` section, select the `bot` option in the `Scopes` box, and in the `Bot Permissions` box that will appear, click the `Administrator` checkbox.<br /><br />
 Once you have done the above, in the final field called `Generated URL` the URL to invite the bot will appear, which will be the one you have to open in a new tab of your browser in order to authorize the bot access to the [guild](https://discord.com/developers/docs/resources/guild) you want.
 
+> If the bot is added to more guilds once it is working, it will only work on its guild and will leave the rest by itself. If it is in several guilds and none of them is configured yet, it will wait until you set the ID of the guild you want to use in the `homeGuild` field of [dynamic.json](https://github.com/EasyXploit/HelpBot/wiki/Configuration#dynamicjson) and restart it.
+
 ## 🐳 Launching the bot with Docker
 Instead of installing `Node.js` and cloning the repository, you can run the bot with [Docker](https://www.docker.com/), using the image published in the GitHub Container Registry (`ghcr.io/easyxploit/helpbot:latest`, for `amd64` and `arm64` processors). The bot is deployed together with a [Watchtower](https://github.com/nicholas-fedor/watchtower) instance that updates it automatically every time a new version is published.
 
